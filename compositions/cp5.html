@@ -1,0 +1,254 @@
+<!doctype html>
+<html lang="ta">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=1920, height=1080" />
+    <link rel="stylesheet" href="../assets/css/theme.css" />
+    <script src="../assets/js/gsap.min.js"></script>
+    <script src="../assets/js/motion-kit.js"></script>
+    <style>
+      #root {
+        position: relative;
+        width: 1920px;
+        height: 1080px;
+        overflow: hidden;
+        background: #081013;
+      }
+      .cp5-bg {
+        background:
+          radial-gradient(ellipse 1100px 660px at 50% 42%, rgba(63, 143, 139, 0.24), transparent 70%),
+          radial-gradient(ellipse 850px 520px at 50% 50%, rgba(224, 180, 92, 0.16), transparent 68%),
+          linear-gradient(180deg, #070e11 0%, #0d181c 52%, #080d0f 100%);
+      }
+      .cp5-plan-row {
+        display: flex;
+        align-items: center;
+        gap: 64px;
+        width: 1580px;
+        justify-content: center;
+      }
+      .cp5-info-stack {
+        width: 560px;
+        display: flex;
+        flex-direction: column;
+        gap: 24px;
+      }
+    </style>
+  </head>
+  <body>
+    <div id="root" data-composition-id="cp5" data-start="0" data-duration="86.238" data-width="1920" data-height="1080">
+      <div class="bg-radial cp5-bg"></div>
+      <div class="bg-grid-pattern"></div>
+      <div id="cp5-dust" class="particles-layer"></div>
+
+      <!-- Scene 5A (0.0s - 17.5s): Bhoomi Puja Foundation -->
+      <div id="cp5-s1" class="scene-layer">
+        <div class="sacred-pill" style="margin-bottom:26px;">அத்தியாயம் 05 • பூமி பூஜை</div>
+        <svg viewBox="0 0 640 320" width="600" height="300" style="margin-bottom:24px;">
+          <!-- Foundation square perspective -->
+          <polygon points="100,220 320,120 540,220 320,300" fill="rgba(224,180,92,0.12)" stroke="#e6b85c" stroke-width="2.5" />
+          <line x1="210" y1="170" x2="430" y2="260" stroke="rgba(224,180,92,0.45)" stroke-width="1.5" />
+          <line x1="430" y1="170" x2="210" y2="260" stroke="rgba(224,180,92,0.45)" stroke-width="1.5" />
+          <!-- Sacred Kalash -->
+          <g transform="translate(320, 175)">
+            <g id="cp5-kalash">
+              <ellipse cx="0" cy="40" rx="58" ry="16" fill="rgba(230,184,92,0.22)" />
+              <path d="M -38 30 C -50 -10, -34 -42, -20 -52 L 20 -52 C 34 -42, 50 -10, 38 30 C 20 42, -20 42, -38 30 Z" fill="rgba(196,109,59,0.75)" stroke="#fae09c" stroke-width="2.2" />
+              <path d="M -28 -52 C -40 -78, -22 -84, -12 -64" fill="rgba(77,163,156,0.75)" stroke="#fae09c" stroke-width="1.5" />
+              <path d="M 28 -52 C 40 -78, 22 -84, 12 -64" fill="rgba(77,163,156,0.75)" stroke="#fae09c" stroke-width="1.5" />
+              <circle cx="0" cy="-70" r="18" fill="rgba(148,92,42,0.9)" stroke="#fae09c" stroke-width="2" />
+              <!-- Coconut top -->
+              <path d="M 0 -102 L -7 -86 L 7 -86 Z" fill="#fae09c" />
+            </g>
+          </g>
+        </svg>
+        <div class="sacred-card" style="max-width:1100px; text-align:center; padding:32px 52px;">
+          <div style="font-family:var(--font-serif); font-size:44px; color:var(--gold-bright); font-weight:700;">
+            “நான் இங்கே வாழ அனுமதி தாருங்கள்”
+          </div>
+          <div class="body-ta" style="margin-top:12px; font-size:26px;">
+            பூமி பூஜை என்பது வெறும் சடங்கு அல்ல — பணிவின் வேண்டுகோள்
+          </div>
+        </div>
+      </div>
+
+      <!-- Scene 5B (17.5s - 31.0s): Subtle Elegant Like & Subscribe Card + Transition -->
+      <div id="cp5-s2" class="scene-layer">
+        <div id="cp5-cta-card" class="sacred-card" style="width:1040px; text-align:center; padding:52px 56px; border-color:rgba(250,224,156,0.65);">
+          <div class="eyebrow" style="margin-bottom:18px;">தொடர்ந்து பயணிக்க</div>
+          <div class="heading-lg" style="color:var(--ink); font-size:48px;">இந்தக் கதை பிடித்திருந்ததா?</div>
+          <div style="display:flex; justify-content:center; gap:36px; margin-top:34px;">
+            <div id="cp5-like-btn" class="sacred-pill" style="padding:16px 38px; font-size:28px; border-color:#fae09c; background:rgba(230,184,92,0.18);">
+              <span>👍</span><span>லைக் செய்யுங்கள்</span>
+            </div>
+            <div id="cp5-sub-btn" class="sacred-pill" style="padding:16px 38px; font-size:28px; border-color:#df7773; background:rgba(217,78,40,0.22); color:#fff;">
+              <span>🔔</span><span>சப்ஸ்கிரைப் செய்யுங்கள்</span>
+            </div>
+          </div>
+          <div id="cp5-transition-note" class="body-ta" style="margin-top:36px; color:var(--gold-bright);">
+            இனி: கதையிலிருந்து கட்டிடக் கலையாக மாறிய விதம் →
+          </div>
+        </div>
+      </div>
+
+      <!-- Scene 5C (31.0s - 66.2s): NE/Eshanyam Head & SW/Niruti Feet -->
+      <div id="cp5-s3" class="scene-layer">
+        <div class="cp5-plan-row">
+          <!-- Architectural Floor Plan Square -->
+          <svg viewBox="0 0 600 622" width="580" height="600" style="flex-shrink:0;">
+            <rect x="30" y="40" width="540" height="540" rx="12" fill="rgba(16,28,32,0.85)" stroke="#e6b85c" stroke-width="3" />
+            <!-- Subtle inner 3x3 grid -->
+            <g stroke="rgba(230,184,92,0.28)" stroke-width="1.4">
+              <line x1="210" y1="40" x2="210" y2="580" />
+              <line x1="390" y1="40" x2="390" y2="580" />
+              <line x1="30" y1="220" x2="570" y2="220" />
+              <line x1="30" y1="400" x2="570" y2="400" />
+            </g>
+            <!-- Diagonal body spine arrow -->
+            <line id="cp5-spine" x1="120" y1="490" x2="480" y2="130" stroke="#fae09c" stroke-width="3.5" stroke-dasharray="10 8" opacity="0.5" />
+            <!-- NE Zone Highlight (Top-Right) -->
+            <rect id="cp5-zone-ne" x="390" y="40" width="180" height="180" rx="8" fill="rgba(34,88,88,0.88)" stroke="#7ce0d6" stroke-width="2.5" opacity="0" />
+            <g id="cp5-ne-label" opacity="0">
+              <text x="480" y="108" text-anchor="middle" fill="#fff" font-family="Noto Sans Tamil" font-size="20" font-weight="700">வடகிழக்கு</text>
+              <text x="480" y="140" text-anchor="middle" fill="#fae09c" font-family="Noto Sans Tamil" font-size="18" font-weight="600">ஈசான்யம்</text>
+              <text x="480" y="170" text-anchor="middle" fill="#d9f7f4" font-family="Noto Sans Tamil" font-size="16">பூஜை அறை</text>
+            </g>
+            <!-- SW Zone Highlight (Bottom-Left) -->
+            <rect id="cp5-zone-sw" x="30" y="400" width="180" height="180" rx="8" fill="rgba(122,64,34,0.92)" stroke="#f0a875" stroke-width="2.5" opacity="0" />
+            <g id="cp5-sw-label" opacity="0">
+              <text x="120" y="468" text-anchor="middle" fill="#fff" font-family="Noto Sans Tamil" font-size="19" font-weight="700">தென்மேற்கு</text>
+              <text x="120" y="500" text-anchor="middle" fill="#fae09c" font-family="Noto Sans Tamil" font-size="18" font-weight="600">நிருதி</text>
+              <text x="120" y="530" text-anchor="middle" fill="#f7dfd0" font-family="Noto Sans Tamil" font-size="15">பாரமும் உறுதியும்</text>
+            </g>
+            <!-- Direction tags -->
+            <text x="300" y="25" text-anchor="middle" fill="#e6b85c" font-family="Noto Sans Tamil" font-size="20" font-weight="700">வடக்கு (N)</text>
+            <text x="300" y="608" text-anchor="middle" fill="#e6b85c" font-family="Noto Sans Tamil" font-size="20" font-weight="700">தெற்கு (S)</text>
+          </svg>
+
+          <div class="cp5-info-stack">
+            <div class="eyebrow">கட்டிடக் கலையின் உட்பொருள்</div>
+            <div id="cp5-card-ne" class="sacred-card" style="border-color:rgba(124,224,214,0.55);">
+              <div class="heading-md" style="color:#8debe2; font-size:34px;">தலை — வடகிழக்கு (ஈசான்யம்)</div>
+              <div class="body-ta" style="margin-top:10px; font-size:25px;">
+                சிவபெருமானின் திசை · தூய்மையாகவும் திறந்ததாகவும் வைத்துப் பூஜை அறை அமைக்கும் மரபு
+              </div>
+            </div>
+            <div id="cp5-card-sw" class="sacred-card" style="border-color:rgba(240,168,117,0.55);">
+              <div class="heading-md" style="color:#f7c59c; font-size:34px;">கால்கள் — தென்மேற்கு (நிருதி)</div>
+              <div class="body-ta" style="margin-top:10px; font-size:25px;">
+                நம்பிக்கை, நிலைத்தன்மை · வீட்டின் பாரமும் உறுதியும் அமைய வேண்டிய மூலை
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Scene 5D (66.2s - 86.238s): 8-Direction Ashtadikpalas Wheel -->
+      <div id="cp5-s4" class="scene-layer">
+        <div style="position:relative; width:900px; height:640px; margin-top:46px;">
+          <svg id="cp5-wheel-svg" viewBox="0 0 900 640" width="900" height="640">
+            <circle cx="450" cy="320" r="245" fill="rgba(12,24,28,0.6)" stroke="rgba(230,184,92,0.5)" stroke-width="2" />
+            <circle cx="450" cy="320" r="170" fill="none" stroke="rgba(77,163,156,0.35)" stroke-width="1.5" stroke-dasharray="6 8" />
+            <circle cx="450" cy="320" r="88" fill="rgba(230,184,92,0.22)" stroke="#fae09c" stroke-width="2.5" />
+            <text x="450" y="314" text-anchor="middle" fill="#fae09c" font-family="Noto Serif Tamil" font-size="25" font-weight="700">சிறிய</text>
+            <text x="450" y="346" text-anchor="middle" fill="#fff" font-family="Noto Serif Tamil" font-size="25" font-weight="700">பிரபஞ்சம்</text>
+          </svg>
+        </div>
+        <div id="cp5-s4-title" style="position:absolute; top:68px; text-align:center;">
+          <div class="eyebrow">அஷ்ட திக்பாலகர்கள்</div>
+          <div class="heading-md" style="margin-top:6px;">எட்டுத் திசைகளிலும் எட்டுக் காவலர்கள்</div>
+        </div>
+      </div>
+
+      <div class="vignette"></div>
+    </div>
+
+    <script>
+      (function () {
+        const tl = gsap.timeline({ paused: true });
+        const kit = window.__VASTU_KIT;
+        kit.addDustField(tl, document.getElementById("cp5-dust"), { count: 28, seed: 55, duration: 86.238, color: "rgba(182,232,226,0.8)", rise: 220 });
+
+        // Build 8-direction Ashtadikpala nodes
+        const wheel = document.getElementById("cp5-wheel-svg");
+        const dirs = [
+          { angle: -90, dir: "வடக்கு", name: "குபேரன்", at: 71.5, main: true },
+          { angle: -45, dir: "வடகிழக்கு", name: "ஈசானன்", at: 74.0, main: false },
+          { angle: 0, dir: "கிழக்கு", name: "இந்திரன்", at: 66.6, main: true },
+          { angle: 45, dir: "தென்கிழக்கு", name: "அக்னி", at: 74.5, main: false },
+          { angle: 90, dir: "தெற்கு", name: "யமன்", at: 68.3, main: true },
+          { angle: 135, dir: "தென்மேற்கு", name: "நிருதி", at: 75.0, main: false },
+          { angle: 180, dir: "மேற்கு", name: "வருணன்", at: 69.8, main: true },
+          { angle: 225, dir: "வடமேற்கு", name: "வாயு", at: 75.5, main: false },
+        ];
+        const nodes = [];
+        dirs.forEach((d) => {
+          const rad = (d.angle * Math.PI) / 180;
+          const r = 248;
+          const cx = 450 + Math.cos(rad) * r;
+          const cy = 320 + Math.sin(rad) * r;
+          const bw = d.main ? 156 : 148;
+          const bh = 74;
+          const g = kit.svgEl("g", { opacity: "0" });
+          const spoke = kit.svgEl("line", {
+            x1: (450 + Math.cos(rad) * 88).toFixed(1),
+            y1: (320 + Math.sin(rad) * 88).toFixed(1),
+            x2: (450 + Math.cos(rad) * (r - 40)).toFixed(1),
+            y2: (320 + Math.sin(rad) * (r - 40)).toFixed(1),
+            stroke: d.main ? "#fae09c" : "rgba(124,224,214,0.65)",
+            "stroke-width": d.main ? "2.4" : "1.5",
+          });
+          const box = kit.svgEl("rect", {
+            x: (cx - bw / 2).toFixed(1),
+            y: (cy - bh / 2).toFixed(1),
+            width: bw,
+            height: bh,
+            rx: "20",
+            fill: d.main ? "rgba(38,30,14,0.96)" : "rgba(14,34,36,0.95)",
+            stroke: d.main ? "#fae09c" : "#7ce0d6",
+            "stroke-width": d.main ? "2.5" : "1.8",
+          });
+          const t1 = kit.svgEl("text", { x: cx.toFixed(1), y: (cy - 4).toFixed(1), "text-anchor": "middle", fill: d.main ? "#fae09c" : "#a8f2ea", "font-family": "Noto Sans Tamil", "font-size": d.main ? "21" : "19", "font-weight": "700" });
+          t1.textContent = d.name;
+          const t2 = kit.svgEl("text", { x: cx.toFixed(1), y: (cy + 21).toFixed(1), "text-anchor": "middle", fill: "#d8c7a6", "font-family": "Noto Sans Tamil", "font-size": "14" });
+          t2.textContent = d.dir;
+          g.appendChild(spoke);
+          g.appendChild(box);
+          g.appendChild(t1);
+          g.appendChild(t2);
+          wheel.appendChild(g);
+          nodes.push({ el: g, at: d.at });
+        });
+
+        // Scene 5A: Bhoomi Puja (0 - 17.6s)
+        kit.sceneWindow(tl, "#cp5-s1", 0.0, 17.6, { enterDur: 0.75, exitDur: 0.6 });
+        tl.fromTo("#cp5-kalash", { scale: 0.85, y: 20, transformOrigin: "center" }, { scale: 1, y: 0, duration: 1.5, ease: "power3.out" }, 0.8);
+
+        // Scene 5B: CTA card (17.6 - 31.1s)
+        kit.sceneWindow(tl, "#cp5-s2", 17.6, 31.1, { enterDur: 0.6, exitDur: 0.6 });
+        tl.fromTo("#cp5-like-btn", { scale: 0.9 }, { scale: 1.08, duration: 0.5, yoyo: true, repeat: 1, ease: "back.out(1.6)" }, 19.0);
+        tl.fromTo("#cp5-sub-btn", { scale: 0.9 }, { scale: 1.08, duration: 0.5, yoyo: true, repeat: 1, ease: "back.out(1.6)" }, 22.8);
+        kit.reveal(tl, "#cp5-transition-note", 26.5, { dur: 0.7, y: 14 });
+
+        // Scene 5C: NE / SW floor plan (31.1 - 66.2s)
+        kit.sceneWindow(tl, "#cp5-s3", 31.1, 66.2, { enterDur: 0.7, exitDur: 0.6 });
+        gsap.set(["#cp5-card-ne", "#cp5-card-sw"], { opacity: 0, x: 26 });
+        tl.to(["#cp5-zone-ne", "#cp5-ne-label"], { opacity: 1, duration: 0.8 }, 32.0);
+        tl.to("#cp5-card-ne", { opacity: 1, x: 0, duration: 0.75, ease: "power3.out" }, 32.3);
+        tl.to(["#cp5-zone-sw", "#cp5-sw-label"], { opacity: 1, duration: 0.8 }, 57.3);
+        tl.to("#cp5-card-sw", { opacity: 1, x: 0, duration: 0.75, ease: "power3.out" }, 57.6);
+
+        // Scene 5D: 8-Direction Wheel (66.2 - 86.238s)
+        kit.sceneWindow(tl, "#cp5-s4", 66.2, 86.238, { enterDur: 0.65, exitDur: 0.6 });
+        kit.reveal(tl, "#cp5-s4-title", 66.5, { dur: 0.7, y: -14 });
+        nodes.forEach((n) => {
+          tl.to(n.el, { opacity: 1, duration: 0.55, ease: "power2.out" }, n.at);
+        });
+
+        window.__timelines = window.__timelines || {};
+        window.__timelines["cp5"] = tl;
+        tl.seek(0);
+      })();
+    </script>
+  </body>
+</html>

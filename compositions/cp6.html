@@ -1,0 +1,207 @@
+<!doctype html>
+<html lang="ta">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=1920, height=1080" />
+    <link rel="stylesheet" href="../assets/css/theme.css" />
+    <script src="../assets/js/gsap.min.js"></script>
+    <script src="../assets/js/motion-kit.js"></script>
+    <style>
+      #root {
+        position: relative;
+        width: 1920px;
+        height: 1080px;
+        overflow: hidden;
+        background: #120e09;
+      }
+      .cp6-bg {
+        background:
+          radial-gradient(ellipse 1000px 640px at 80% 42%, rgba(235, 190, 96, 0.24), transparent 68%),
+          radial-gradient(ellipse 900px 580px at 20% 25%, rgba(77, 163, 156, 0.16), transparent 65%),
+          linear-gradient(180deg, #0f0b07 0%, #19130c 55%, #0e0a07 100%);
+      }
+      .cp6-texts-grid {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 32px;
+        width: 1420px;
+      }
+      .cp6-text-card {
+        padding: 34px 40px;
+        background: linear-gradient(155deg, rgba(46, 33, 18, 0.9), rgba(18, 13, 8, 0.94));
+      }
+      .cp6-arch-row {
+        display: flex;
+        gap: 54px;
+        width: 1320px;
+        justify-content: center;
+      }
+      .cp6-arch-card {
+        flex: 1;
+        text-align: center;
+        padding: 48px 34px;
+      }
+    </style>
+  </head>
+  <body>
+    <div id="root" data-composition-id="cp6" data-start="0" data-duration="67.038" data-width="1920" data-height="1080">
+      <div class="bg-radial cp6-bg"></div>
+      <div class="bg-grid-pattern"></div>
+      <div id="cp6-dust" class="particles-layer"></div>
+
+      <!-- Scene 6A (0.0s - 22.6s): Morning Light (East) & Cool Breeze (North) -->
+      <div id="cp6-s1" class="scene-layer">
+        <div class="sacred-pill" style="position:absolute; top:68px;">அத்தியாயம் 06 • இயற்கையும் தெய்வீகமும்</div>
+        <svg viewBox="0 0 1160 540" width="1120" height="520" style="overflow:visible;">
+          <defs>
+            <linearGradient id="cp6-sunray" x1="1" y1="0" x2="0" y2="1">
+              <stop offset="0%" stop-color="#ffe494" stop-opacity="0.62" />
+              <stop offset="100%" stop-color="#e6b85c" stop-opacity="0" />
+            </linearGradient>
+            <linearGradient id="cp6-breeze" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0%" stop-color="#7ce0d6" stop-opacity="0.58" />
+              <stop offset="100%" stop-color="#4da39c" stop-opacity="0" />
+            </linearGradient>
+          </defs>
+
+          <!-- House blueprint box -->
+          <rect x="310" y="130" width="540" height="320" rx="10" fill="rgba(20,16,11,0.85)" stroke="#e6b85c" stroke-width="3" />
+          <polygon points="270,130 580,40 890,130" fill="rgba(196,109,59,0.22)" stroke="#e6b85c" stroke-width="2.5" />
+
+          <!-- East Sunlight Beams entering right side -->
+          <g id="cp6-sunbeams">
+            <polygon points="1080,150 1080,290 520,390 520,240" fill="url(#cp6-sunray)" />
+            <circle cx="1060" cy="180" r="46" fill="rgba(255,228,148,0.45)" stroke="#fae09c" stroke-width="2" />
+            <text x="1060" y="256" text-anchor="middle" fill="#fae09c" font-family="Noto Sans Tamil" font-size="24" font-weight="700">கிழக்கு</text>
+            <text x="1060" y="286" text-anchor="middle" fill="#f5ebd6" font-family="Noto Sans Tamil" font-size="20">காலை ஒளி</text>
+          </g>
+
+          <!-- North Cool Breeze entering top/left -->
+          <g id="cp6-wind">
+            <path d="M 110 210 Q 220 175 330 210 T 550 210" fill="none" stroke="url(#cp6-breeze)" stroke-width="7" stroke-linecap="round" />
+            <path d="M 110 270 Q 220 235 330 270 T 550 270" fill="none" stroke="url(#cp6-breeze)" stroke-width="6" stroke-linecap="round" />
+            <path d="M 110 330 Q 220 295 330 330 T 550 330" fill="none" stroke="url(#cp6-breeze)" stroke-width="5" stroke-linecap="round" />
+            <text x="120" y="160" text-anchor="middle" fill="#8debe2" font-family="Noto Sans Tamil" font-size="24" font-weight="700">வடக்கு</text>
+            <text x="120" y="190" text-anchor="middle" fill="#d9f7f4" font-family="Noto Sans Tamil" font-size="20">குளிர்ந்த காற்று</text>
+          </g>
+
+          <!-- Center blessing label -->
+          <g id="cp6-grace" opacity="0">
+            <rect x="405" y="242" width="350" height="84" rx="16" fill="rgba(16,12,8,0.92)" stroke="#fae09c" stroke-width="2" />
+            <text x="580" y="294" text-anchor="middle" fill="#fae09c" font-family="Noto Serif Tamil" font-size="30" font-weight="700">தெய்வங்களின் அருள்</text>
+          </g>
+        </svg>
+      </div>
+
+      <!-- Scene 6B (22.6s - 32.2s): Master Architects Vishvakarma & Mayan -->
+      <div id="cp6-s2" class="scene-layer">
+        <div class="eyebrow" style="margin-bottom:24px;">மாமேதை சிற்பிகள்</div>
+        <div class="cp6-arch-row">
+          <div id="cp6-arch-1" class="sacred-card cp6-arch-card">
+            <svg viewBox="0 0 120 120" width="110" height="110" style="margin-bottom:18px;">
+              <circle cx="60" cy="60" r="50" fill="rgba(230,184,92,0.18)" stroke="#fae09c" stroke-width="2" />
+              <line x1="60" y1="22" x2="32" y2="92" stroke="#fae09c" stroke-width="4" stroke-linecap="round" />
+              <line x1="60" y1="22" x2="88" y2="92" stroke="#fae09c" stroke-width="4" stroke-linecap="round" />
+              <path d="M 40 66 Q 60 76 80 66" fill="none" stroke="#e6b85c" stroke-width="2.5" />
+            </svg>
+            <div class="heading-lg" style="font-size:44px; color:var(--gold-bright);">விஸ்வகர்மா</div>
+            <div class="body-ta" style="margin-top:12px;">தேவ சிற்பி · Divine Architect</div>
+          </div>
+          <div id="cp6-arch-2" class="sacred-card cp6-arch-card">
+            <svg viewBox="0 0 120 120" width="110" height="110" style="margin-bottom:18px;">
+              <circle cx="60" cy="60" r="50" fill="rgba(196,109,59,0.22)" stroke="#f0a875" stroke-width="2" />
+              <rect x="34" y="34" width="52" height="52" fill="none" stroke="#fae09c" stroke-width="3" />
+              <rect x="34" y="34" width="52" height="52" fill="none" stroke="#f0a875" stroke-width="2" transform="rotate(45 60 60)" />
+            </svg>
+            <div class="heading-lg" style="font-size:44px; color:#f7c59c;">மயன்</div>
+            <div class="body-ta" style="margin-top:12px;">அசுரர்களின் மாபெரும் கலைஞன்</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Scene 6C (32.2s - 53.6s): Four Classical Texts -->
+      <div id="cp6-s3" class="scene-layer">
+        <div class="eyebrow" style="margin-bottom:24px;">மரபைத் தாங்கும் சிற்ப நூல்கள்</div>
+        <div class="cp6-texts-grid">
+          <div id="cp6-t1" class="sacred-card cp6-text-card">
+            <div style="font-size:20px; color:var(--gold); letter-spacing:0.12em;">தமிழ் மரபின் ஆணிவேர்</div>
+            <div class="heading-md" style="margin-top:8px;">மயமதம்</div>
+            <div class="body-ta" style="margin-top:8px; font-size:24px;">மயன் பெயரால் அமைந்த புகழ்பெற்ற நூல்</div>
+          </div>
+          <div id="cp6-t2" class="sacred-card cp6-text-card">
+            <div style="font-size:20px; color:var(--gold); letter-spacing:0.12em;">தென்னிந்திய மரபு</div>
+            <div class="heading-md" style="margin-top:8px;">மானசாரம்</div>
+            <div class="body-ta" style="margin-top:8px; font-size:24px;">அளவியல் மற்றும் கட்டிட வடிவமைப்பு</div>
+          </div>
+          <div id="cp6-t3" class="sacred-card cp6-text-card">
+            <div style="font-size:20px; color:var(--gold); letter-spacing:0.12em;">பாரம்பரிய விதிகள்</div>
+            <div class="heading-md" style="margin-top:8px;">விஸ்வகர்ம பிரகாசம்</div>
+            <div class="body-ta" style="margin-top:8px; font-size:24px;">வாஸ்து விதிகளின் தொகுப்பு நூல்</div>
+          </div>
+          <div id="cp6-t4" class="sacred-card cp6-text-card" style="border-color:rgba(250,224,156,0.7);">
+            <div style="font-size:20px; color:var(--gold-bright); letter-spacing:0.12em;">தமிழகத் தனி வழக்கு</div>
+            <div class="heading-md" style="margin-top:8px;">மனையடி சாஸ்திரம்</div>
+            <div class="body-ta" style="margin-top:8px; font-size:24px;">மனையின் அளவுகளையும் அடிகளையும் கணக்கிடும் முறை</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Scene 6D (53.6s - 67.038s): Temple Garbhagriha Over Mandala -->
+      <div id="cp6-s4" class="scene-layer">
+        <div class="eyebrow" style="margin-bottom:18px;">ஆகம சிற்ப ரகசியம்</div>
+        <svg viewBox="0 0 640 460" width="620" height="445">
+          <!-- Concentric Temple Prakaram & Garbhagriha -->
+          <rect x="110" y="20" width="420" height="420" rx="8" fill="rgba(22,16,10,0.82)" stroke="rgba(230,184,92,0.45)" stroke-width="2" />
+          <rect x="170" y="80" width="300" height="300" rx="6" fill="rgba(34,24,14,0.85)" stroke="rgba(230,184,92,0.68)" stroke-width="2.5" />
+          <rect id="cp6-sanctum" x="245" y="155" width="150" height="150" rx="6" fill="rgba(246,194,72,0.34)" stroke="#fae09c" stroke-width="3.5" />
+          <circle cx="320" cy="230" r="34" fill="rgba(250,224,156,0.45)" stroke="#fff" stroke-width="2" />
+          <text x="320" y="238" text-anchor="middle" fill="#181006" font-family="Noto Sans Tamil" font-size="22" font-weight="700">கருவறை</text>
+          <!-- Subtle diagonal mandala cross -->
+          <line x1="110" y1="20" x2="530" y2="440" stroke="rgba(250,224,156,0.22)" stroke-width="1.5" stroke-dasharray="8 8" />
+          <line x1="530" y1="20" x2="110" y2="440" stroke="rgba(250,224,156,0.22)" stroke-width="1.5" stroke-dasharray="8 8" />
+        </svg>
+        <div class="sacred-pill" style="margin-top:20px; font-size:27px;">
+          கருவறையின் கீழும் அதே வாஸ்து புருஷ மண்டலத்தின் மையம் இருக்கிறது
+        </div>
+      </div>
+
+      <div class="vignette"></div>
+    </div>
+
+    <script>
+      (function () {
+        const tl = gsap.timeline({ paused: true });
+        const kit = window.__VASTU_KIT;
+        kit.addDustField(tl, document.getElementById("cp6-dust"), { count: 28, seed: 66, duration: 67.038, color: "rgba(242,208,136,0.85)", rise: 190 });
+
+        // Scene 6A: Sunlight & Breeze (0 - 22.6s)
+        kit.sceneWindow(tl, "#cp6-s1", 0.0, 22.6, { enterDur: 0.75, exitDur: 0.6 });
+        tl.fromTo("#cp6-sunbeams", { opacity: 0, x: 40 }, { opacity: 1, x: 0, duration: 1.5, ease: "power2.out" }, 0.8);
+        tl.fromTo("#cp6-wind", { opacity: 0, x: -40 }, { opacity: 1, x: 0, duration: 1.5, ease: "power2.out" }, 3.0);
+        tl.to("#cp6-grace", { opacity: 1, duration: 0.9, ease: "power2.out" }, 18.6);
+
+        // Scene 6B: Architects (22.6 - 32.2s)
+        kit.sceneWindow(tl, "#cp6-s2", 22.6, 32.2, { enterDur: 0.65, exitDur: 0.6 });
+        gsap.set(["#cp6-arch-1", "#cp6-arch-2"], { opacity: 0, y: 26 });
+        kit.reveal(tl, "#cp6-arch-1", 25.8, { dur: 0.7, y: 24 });
+        kit.reveal(tl, "#cp6-arch-2", 28.7, { dur: 0.7, y: 24 });
+
+        // Scene 6C: Four Classical Texts (32.2 - 53.6s)
+        kit.sceneWindow(tl, "#cp6-s3", 32.2, 53.6, { enterDur: 0.65, exitDur: 0.6 });
+        gsap.set(["#cp6-t1", "#cp6-t2", "#cp6-t3", "#cp6-t4"], { opacity: 0, y: 24 });
+        kit.reveal(tl, "#cp6-t1", 32.5, { dur: 0.7, y: 24 });
+        kit.reveal(tl, "#cp6-t2", 39.3, { dur: 0.7, y: 24 });
+        kit.reveal(tl, "#cp6-t3", 41.5, { dur: 0.7, y: 24 });
+        kit.reveal(tl, "#cp6-t4", 44.7, { dur: 0.75, y: 24 });
+
+        // Scene 6D: Garbhagriha (53.6 - 67.038s)
+        kit.sceneWindow(tl, "#cp6-s4", 53.6, 67.038, { enterDur: 0.75, exitDur: 0.6 });
+        tl.fromTo("#cp6-sanctum", { scale: 0.86, opacity: 0.4, transformOrigin: "center" }, { scale: 1.04, opacity: 1, duration: 2.2, ease: "sine.inOut", repeat: 2, yoyo: true }, 55.0);
+
+        window.__timelines = window.__timelines || {};
+        window.__timelines["cp6"] = tl;
+        tl.seek(0);
+      })();
+    </script>
+  </body>
+</html>

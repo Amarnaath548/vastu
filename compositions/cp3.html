@@ -1,0 +1,272 @@
+<!doctype html>
+<html lang="ta">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=1920, height=1080" />
+    <link rel="stylesheet" href="../assets/css/theme.css" />
+    <script src="../assets/js/gsap.min.js"></script>
+    <script src="../assets/js/motion-kit.js"></script>
+    <style>
+      #root {
+        position: relative;
+        width: 1920px;
+        height: 1080px;
+        overflow: hidden;
+        background: #0d0c09;
+      }
+      .cp3-bg {
+        background:
+          radial-gradient(ellipse 1000px 660px at 50% 44%, rgba(212, 162, 76, 0.24), transparent 68%),
+          radial-gradient(ellipse 900px 560px at 50% 50%, rgba(59, 110, 165, 0.16), transparent 72%),
+          linear-gradient(180deg, #0b0a07 0%, #15120c 55%, #0c0a08 100%);
+      }
+      .cp3-mandala-wrap {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        gap: 64px;
+        width: 1580px;
+      }
+      .cp3-legend {
+        width: 520px;
+        display: flex;
+        flex-direction: column;
+        gap: 22px;
+      }
+      .cp3-stat {
+        display: flex;
+        align-items: center;
+        gap: 20px;
+        padding: 20px 26px;
+        border-radius: 14px;
+        background: rgba(24, 18, 12, 0.84);
+        border: 1px solid rgba(230, 184, 92, 0.34);
+      }
+      .cp3-stat-num {
+        font-family: var(--font-serif);
+        font-size: 46px;
+        font-weight: 700;
+        color: var(--gold-bright);
+        min-width: 82px;
+        text-align: center;
+      }
+      .cp3-stat-swatch {
+        width: 18px;
+        height: 18px;
+        border-radius: 4px;
+        flex-shrink: 0;
+      }
+    </style>
+  </head>
+  <body>
+    <div id="root" data-composition-id="cp3" data-start="0" data-duration="48.882" data-width="1920" data-height="1080">
+      <div class="bg-radial cp3-bg"></div>
+      <div class="bg-grid-pattern"></div>
+      <div id="cp3-dust" class="particles-layer"></div>
+
+      <!-- Scene 3A (0.0s - 28.0s): Cosmic Spread & Four Major Devas Converge -->
+      <div id="cp3-s1" class="scene-layer">
+        <div class="sacred-pill" style="position:absolute; top:68px;">அத்தியாயம் 03 • தேவர்களின் ஒருங்கிணைப்பு</div>
+        <svg viewBox="0 0 1240 680" width="1240" height="680" style="overflow:visible; margin-top:26px;">
+          <!-- Directional axes -->
+          <g stroke="rgba(230,184,92,0.42)" stroke-width="2" stroke-dasharray="10 8">
+            <line x1="620" y1="60" x2="620" y2="620" />
+            <line x1="220" y1="340" x2="1020" y2="340" />
+          </g>
+          <circle cx="620" cy="340" r="220" fill="none" stroke="rgba(230,184,92,0.3)" stroke-width="1.5" />
+          <circle cx="620" cy="340" r="140" fill="rgba(212,162,76,0.12)" stroke="#e6b85c" stroke-width="2" />
+
+          <!-- Stretched body diagonal vector -->
+          <g transform="translate(620,340)">
+            <g id="cp3-stretch">
+              <line x1="-220" y1="220" x2="220" y2="-220" stroke="#fae09c" stroke-width="5" stroke-linecap="round" opacity="0.7" />
+              <circle cx="220" cy="-220" r="28" fill="rgba(250,224,156,0.25)" stroke="#fae09c" stroke-width="2.5" />
+              <text x="220" y="-212" text-anchor="middle" fill="#fae09c" font-family="Noto Sans Tamil" font-size="21" font-weight="700">தலை</text>
+              <circle cx="-220" cy="220" r="28" fill="rgba(217,78,40,0.25)" stroke="#e6b85c" stroke-width="2.5" />
+              <text x="-220" y="228" text-anchor="middle" fill="#f5ebd6" font-family="Noto Sans Tamil" font-size="19" font-weight="700">கால்</text>
+            </g>
+          </g>
+
+          <!-- Four Deva Emblem Nodes converging -->
+          <g transform="translate(620, 90)">
+            <g id="cp3-deva-n">
+              <rect x="-70" y="-32" width="140" height="64" rx="32" fill="#181410" stroke="#e6b85c" stroke-width="2.5" />
+              <text y="8" text-anchor="middle" fill="#fae09c" font-family="Noto Sans Tamil" font-size="22" font-weight="700">குபேரன்</text>
+            </g>
+          </g>
+          <g transform="translate(970, 340)">
+            <g id="cp3-deva-e">
+              <rect x="-76" y="-32" width="152" height="64" rx="32" fill="#181410" stroke="#e6b85c" stroke-width="2.5" />
+              <text y="8" text-anchor="middle" fill="#fae09c" font-family="Noto Sans Tamil" font-size="22" font-weight="700">இந்திரன்</text>
+            </g>
+          </g>
+          <g transform="translate(620, 590)">
+            <g id="cp3-deva-s">
+              <rect x="-66" y="-32" width="132" height="64" rx="32" fill="#181410" stroke="#e6b85c" stroke-width="2.5" />
+              <text y="8" text-anchor="middle" fill="#fae09c" font-family="Noto Sans Tamil" font-size="22" font-weight="700">யமன்</text>
+            </g>
+          </g>
+          <g transform="translate(270, 340)">
+            <g id="cp3-deva-w">
+              <rect x="-76" y="-32" width="152" height="64" rx="32" fill="#181410" stroke="#e6b85c" stroke-width="2.5" />
+              <text y="8" text-anchor="middle" fill="#fae09c" font-family="Noto Sans Tamil" font-size="22" font-weight="700">வருணன்</text>
+            </g>
+          </g>
+
+          <!-- Turning point badge -->
+          <g transform="translate(620,340)">
+            <g id="cp3-pivot" opacity="0">
+              <rect x="-175" y="-36" width="350" height="72" rx="36" fill="rgba(16,12,8,0.95)" stroke="#fae09c" stroke-width="2.5" />
+              <text y="9" text-anchor="middle" fill="#fae09c" font-family="Noto Serif Tamil" font-size="25" font-weight="700">உலக வரலாறு மாறியது</text>
+            </g>
+          </g>
+        </svg>
+      </div>
+
+      <!-- Scene 3B (28.0s - 48.882s): HERO 9x9 Vastu Purusha Mandala (45 Devas) -->
+      <div id="cp3-s2" class="scene-layer">
+        <div class="cp3-mandala-wrap">
+          <div style="position:relative; width:640px; height:640px; flex-shrink:0;">
+            <svg id="cp3-mandala-svg" viewBox="0 0 640 640" width="640" height="640"></svg>
+          </div>
+          <div class="cp3-legend">
+            <div class="eyebrow">வாஸ்து புருஷ மண்டலம்</div>
+            <div class="heading-lg" style="font-size:48px;">9 × 9 = 81 பதங்கள்</div>
+            <div id="cp3-leg-1" class="cp3-stat">
+              <div class="cp3-stat-num">32</div>
+              <div>
+                <div style="font-size:26px; font-weight:700; color:var(--ink);">வெளிப்புறத் தேவர்கள்</div>
+                <div style="font-size:21px; color:var(--ink-dim);">எல்லைக் காவல் வளையம்</div>
+              </div>
+            </div>
+            <div id="cp3-leg-2" class="cp3-stat">
+              <div class="cp3-stat-num">12</div>
+              <div>
+                <div style="font-size:26px; font-weight:700; color:var(--ink);">உள்வளையத் தேவர்கள்</div>
+                <div style="font-size:21px; color:var(--ink-dim);">ஆற்றல் சமநிலை வளையம்</div>
+              </div>
+            </div>
+            <div id="cp3-leg-3" class="cp3-stat" style="border-color:rgba(250,224,156,0.75); background:rgba(70,48,16,0.52);">
+              <div class="cp3-stat-num">01</div>
+              <div>
+                <div style="font-size:26px; font-weight:700; color:var(--gold-bright);">பிரம்மஸ்தானம் (மையம்)</div>
+                <div style="font-size:21px; color:var(--ink);">பிரம்மதேவர் நின்ற புனித இடம்</div>
+              </div>
+            </div>
+            <div id="cp3-total-badge" class="sacred-pill" style="justify-content:center; font-size:28px; margin-top:6px;">
+              மொத்தம்: 45 தேவர்கள்
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="vignette"></div>
+    </div>
+
+    <script>
+      (function () {
+        const tl = gsap.timeline({ paused: true });
+        const kit = window.__VASTU_KIT;
+        kit.addDustField(tl, document.getElementById("cp3-dust"), { count: 28, seed: 33, duration: 48.882, color: "rgba(240,198,108,0.82)", rise: 190 });
+
+        // Build deterministic 9x9 Vastu Purusha Mandala SVG
+        const svg = document.getElementById("cp3-mandala-svg");
+        const size = 640;
+        const pad = 26;
+        const gridSize = size - pad * 2;
+        const cell = gridSize / 9;
+
+        const outerCells = [];
+        const innerCells = [];
+        const brahmaCells = [];
+
+        for (let r = 0; r < 9; r++) {
+          for (let c = 0; c < 9; c++) {
+            const x = pad + c * cell;
+            const y = pad + r * cell;
+            const isBrahma = r >= 3 && r <= 5 && c >= 3 && c <= 5;
+            const isOuter = r === 0 || r === 8 || c === 0 || c === 8;
+            const fill = isBrahma
+              ? "rgba(246, 194, 72, 0.58)"
+              : isOuter
+                ? "rgba(59, 110, 165, 0.42)"
+                : "rgba(186, 132, 54, 0.34)";
+            const rect = kit.svgEl("rect", {
+              x: (x + 2).toFixed(1),
+              y: (y + 2).toFixed(1),
+              width: (cell - 4).toFixed(1),
+              height: (cell - 4).toFixed(1),
+              rx: "4",
+              fill: fill,
+              stroke: isBrahma ? "#fae09c" : "#e6b85c",
+              "stroke-width": isBrahma ? "2" : "1.1",
+              opacity: "0",
+            });
+            svg.appendChild(rect);
+            if (isBrahma) brahmaCells.push(rect);
+            else if (isOuter) outerCells.push(rect);
+            else innerCells.push(rect);
+          }
+        }
+
+        // Frame border & Brahmasthanam emblem
+        const frame = kit.svgEl("rect", {
+          x: pad, y: pad, width: gridSize, height: gridSize,
+          fill: "none", stroke: "#fae09c", "stroke-width": "3", rx: "6",
+        });
+        svg.appendChild(frame);
+
+        const brahmaLabel = kit.svgEl("g", { id: "cp3-brahma-txt", opacity: "0" });
+        const bBg = kit.svgEl("rect", { x: 186, y: 288, width: 268, height: 64, rx: 14, fill: "rgba(18,12,6,0.94)", stroke: "#fae09c", "stroke-width": "2.2" });
+        const bTxt = kit.svgEl("text", { x: 320, y: 328, "text-anchor": "middle", fill: "#fae09c", "font-family": "Noto Sans Tamil", "font-size": "22", "font-weight": "700" });
+        bTxt.textContent = "பிரம்மஸ்தானம்";
+        brahmaLabel.appendChild(bBg);
+        brahmaLabel.appendChild(bTxt);
+        svg.appendChild(brahmaLabel);
+
+        // Scene 3A (0.0 - 28.2s)
+        kit.sceneWindow(tl, "#cp3-s1", 0.0, 28.3, { enterDur: 0.7, exitDur: 0.65 });
+        tl.fromTo("#cp3-stretch", { scale: 0.5, opacity: 0, transformOrigin: "center" }, { scale: 1, opacity: 1, duration: 1.5, ease: "power3.out" }, 1.2);
+        gsap.set(["#cp3-deva-e", "#cp3-deva-w", "#cp3-deva-s", "#cp3-deva-n"], { opacity: 0, scale: 0.6 });
+        // Cues: Indra 16.9, Varuna 17.5, Yama 18.2, Kubera 19.4 (comp +0.5)
+        tl.to("#cp3-deva-e", { opacity: 1, scale: 1, duration: 0.6, ease: "back.out(1.4)" }, 17.3);
+        tl.to("#cp3-deva-w", { opacity: 1, scale: 1, duration: 0.6, ease: "back.out(1.4)" }, 18.1);
+        tl.to("#cp3-deva-s", { opacity: 1, scale: 1, duration: 0.6, ease: "back.out(1.4)" }, 18.8);
+        tl.to("#cp3-deva-n", { opacity: 1, scale: 1, duration: 0.6, ease: "back.out(1.4)" }, 19.9);
+
+        // Converge inward to press down
+        tl.to("#cp3-deva-e", { x: -165, duration: 1.6, ease: "power2.inOut" }, 21.5);
+        tl.to("#cp3-deva-w", { x: 165, duration: 1.6, ease: "power2.inOut" }, 21.5);
+        tl.to("#cp3-deva-n", { y: 120, duration: 1.6, ease: "power2.inOut" }, 21.5);
+        tl.to("#cp3-deva-s", { y: -120, duration: 1.6, ease: "power2.inOut" }, 21.5);
+        tl.fromTo("#cp3-pivot", { opacity: 0, scale: 0.85 }, { opacity: 1, scale: 1, duration: 0.8, ease: "power3.out" }, 24.4);
+
+        // Scene 3B: 9x9 Mandala lights up (28.2 - 48.882s)
+        kit.sceneWindow(tl, "#cp3-s2", 28.2, 48.882, { enterDur: 0.75, exitDur: 0.6 });
+        // Outer ring cells light up sequentially
+        outerCells.forEach((cellEl, i) => {
+          tl.to(cellEl, { opacity: 1, duration: 0.25 }, 29.2 + i * 0.14);
+        });
+        // Inner ring cells light up
+        innerCells.forEach((cellEl, i) => {
+          tl.to(cellEl, { opacity: 1, duration: 0.25 }, 33.0 + i * 0.08);
+        });
+        // Brahmasthanam lights up right on cue (~36.25 SRT -> 36.75 comp)
+        brahmaCells.forEach((cellEl, i) => {
+          tl.to(cellEl, { opacity: 1, duration: 0.4 }, 36.6 + i * 0.08);
+        });
+        tl.to(brahmaLabel, { opacity: 1, duration: 0.7, ease: "power2.out" }, 37.8);
+
+        gsap.set(["#cp3-leg-1", "#cp3-leg-2", "#cp3-leg-3", "#cp3-total-badge"], { opacity: 0, x: 30 });
+        tl.to("#cp3-leg-1", { opacity: 1, x: 0, duration: 0.6, ease: "power3.out" }, 31.8);
+        tl.to("#cp3-leg-2", { opacity: 1, x: 0, duration: 0.6, ease: "power3.out" }, 34.0);
+        tl.to("#cp3-leg-3", { opacity: 1, x: 0, duration: 0.65, ease: "power3.out" }, 37.1);
+        tl.to("#cp3-total-badge", { opacity: 1, x: 0, duration: 0.7, ease: "back.out(1.3)" }, 43.4);
+
+        window.__timelines = window.__timelines || {};
+        window.__timelines["cp3"] = tl;
+        tl.seek(0);
+      })();
+    </script>
+  </body>
+</html>

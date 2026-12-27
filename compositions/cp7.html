@@ -1,0 +1,176 @@
+<!doctype html>
+<html lang="ta">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=1920, height=1080" />
+    <link rel="stylesheet" href="../assets/css/theme.css" />
+    <script src="../assets/js/gsap.min.js"></script>
+    <script src="../assets/js/motion-kit.js"></script>
+    <style>
+      #root {
+        position: relative;
+        width: 1920px;
+        height: 1080px;
+        overflow: hidden;
+        background: #0d0a07;
+      }
+      .cp7-bg {
+        background:
+          radial-gradient(ellipse 980px 640px at 50% 48%, rgba(255, 186, 78, 0.28), transparent 68%),
+          radial-gradient(ellipse 760px 420px at 50% 80%, rgba(217, 107, 107, 0.14), transparent 66%),
+          linear-gradient(180deg, #0b0806 0%, #171009 58%, #0a0705 100%);
+      }
+      .cp7-mantra {
+        font-family: var(--font-serif);
+        font-size: 64px;
+        font-weight: 700;
+        color: var(--gold-bright);
+        text-shadow: 0 0 36px rgba(255, 190, 85, 0.55);
+      }
+    </style>
+  </head>
+  <body>
+    <div id="root" data-composition-id="cp7" data-start="0" data-duration="79.850" data-width="1920" data-height="1080">
+      <div class="bg-radial cp7-bg"></div>
+      <div class="bg-grid-pattern"></div>
+      <div id="cp7-dust" class="particles-layer"></div>
+
+      <!-- Scene 7A (0.0s - 23.4s): Not Fear — Humility -->
+      <div id="cp7-s1" class="scene-layer">
+        <div class="sacred-pill" style="margin-bottom:28px;">அத்தியாயம் 07 • பணிவின் ஆன்மா</div>
+        <div id="cp7-not-fear" class="sacred-card" style="max-width:1180px; text-align:center; padding:40px 56px;">
+          <div style="font-size:36px; color:#c9b796; text-decoration:line-through; text-decoration-color:rgba(217,78,40,0.8); text-decoration-thickness:3px;">
+            வாஸ்து என்பது அச்சத்தை விற்கும் வியாபாரம் அல்ல
+          </div>
+          <div class="gold-divider" style="margin-top:30px; margin-bottom:28px;"></div>
+          <div id="cp7-soul-word" style="opacity:0;">
+            <div class="eyebrow">அதன் உண்மையான ஆன்மா</div>
+            <div class="heading-xl" style="font-size:108px; color:var(--gold-bright); margin-top:8px;">பணிவு</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Scene 7B (23.4s - 51.5s): Patient Guardian Beneath Our Home -->
+      <div id="cp7-s2" class="scene-layer">
+        <svg viewBox="0 0 880 460" width="840" height="440">
+          <!-- Warm radiant aura beneath earth -->
+          <ellipse cx="440" cy="340" rx="340" ry="90" fill="rgba(230,184,92,0.18)" />
+          <!-- Calm Home above -->
+          <g id="cp7-home" transform="translate(440, 215)">
+            <polygon points="-130,-20 0,-110 130,-20" fill="rgba(196,109,59,0.34)" stroke="#fae09c" stroke-width="3" />
+            <rect x="-100" y="-20" width="200" height="105" fill="rgba(24,18,12,0.9)" stroke="#e6b85c" stroke-width="3" />
+            <rect x="-24" y="25" width="48" height="60" fill="rgba(255,196,92,0.62)" />
+            <rect x="-74" y="10" width="32" height="32" fill="rgba(255,212,128,0.45)" stroke="#fae09c" stroke-width="1.5" />
+            <rect x="42" y="10" width="32" height="32" fill="rgba(255,212,128,0.45)" stroke="#fae09c" stroke-width="1.5" />
+          </g>
+          <!-- Ground line -->
+          <line x1="80" y1="300" x2="800" y2="300" stroke="#fae09c" stroke-width="3" />
+          <!-- Supporting Mandala Grid underneath -->
+          <g id="cp7-base-grid" transform="translate(240, 315)" opacity="0.9">
+            <rect x="0" y="0" width="400" height="90" rx="10" fill="rgba(230,184,92,0.18)" stroke="#e6b85c" stroke-width="2" />
+            <line x1="100" y1="0" x2="100" y2="90" stroke="rgba(230,184,92,0.45)" stroke-width="1.5" />
+            <line x1="200" y1="0" x2="200" y2="90" stroke="rgba(230,184,92,0.45)" stroke-width="1.5" />
+            <line x1="300" y1="0" x2="300" y2="90" stroke="rgba(230,184,92,0.45)" stroke-width="1.5" />
+            <line x1="0" y1="45" x2="400" y2="45" stroke="rgba(230,184,92,0.45)" stroke-width="1.5" />
+            <text x="200" y="54" text-anchor="middle" fill="#fae09c" font-family="Noto Serif Tamil" font-size="24" font-weight="700">வாஸ்து புருஷன்</text>
+          </g>
+        </svg>
+        <div id="cp7-mercy-pill" class="sacred-pill" style="margin-top:24px; font-size:29px;">
+          பணிவுக்கும் வணக்கத்துக்கும் முன் காவலனாக மாறும் சக்தி
+        </div>
+      </div>
+
+      <!-- Scene 7C (51.5s - 66.5s): Hero Traditional Oil Lamp (Diya) & Sacred Mantra -->
+      <div id="cp7-s3" class="scene-layer">
+        <svg viewBox="0 0 600 360" width="660" height="396" style="overflow:visible;">
+          <defs>
+            <radialGradient id="cp7-lamp-aura" cx="50%" cy="46%" r="50%">
+              <stop offset="0%" stop-color="#ffe89e" stop-opacity="0.72" />
+              <stop offset="40%" stop-color="#ffaa3c" stop-opacity="0.28" />
+              <stop offset="100%" stop-color="#0d0a07" stop-opacity="0" />
+            </radialGradient>
+            <linearGradient id="cp7-flame-g" x1="0" y1="1" x2="0" y2="0">
+              <stop offset="0%" stop-color="#d94e28" />
+              <stop offset="42%" stop-color="#ffaa2c" />
+              <stop offset="100%" stop-color="#fff8d6" />
+            </linearGradient>
+          </defs>
+          <circle id="cp7-glow" cx="300" cy="145" r="185" fill="url(#cp7-lamp-aura)" />
+          <!-- Traditional Brass Lamp (Agal / Vilakku) -->
+          <g transform="translate(300, 240)">
+            <!-- Base pedestal -->
+            <ellipse cx="0" cy="54" rx="76" ry="16" fill="rgba(186,132,42,0.55)" stroke="#fae09c" stroke-width="2" />
+            <rect x="-14" y="16" width="28" height="38" fill="#c79538" stroke="#fae09c" stroke-width="1.5" />
+            <!-- Bowl -->
+            <path d="M -98 -10 C -78 28, -32 32, 0 32 C 32 32, 78 28, 98 -10 C 66 -2, -66 -2, -98 -10 Z" fill="#d9a644" stroke="#fae09c" stroke-width="2.5" />
+            <ellipse cx="0" cy="-10" rx="92" ry="14" fill="#6b4514" stroke="#fae09c" stroke-width="2" />
+            <!-- Wick flame (outer static translate, inner animated group) -->
+            <g transform="translate(0, -14)">
+              <g id="cp7-flame">
+                <path d="M 0 -108 C 36 -56, 36 -18, 0 2 C -36 -18, -36 -56, 0 -108 Z" fill="url(#cp7-flame-g)" />
+                <path d="M 0 -64 C 15 -34, 15 -14, 0 -2 C -15 -14, -15 -34, 0 -64 Z" fill="#fffce8" opacity="0.92" />
+              </g>
+            </g>
+          </g>
+        </svg>
+
+        <div id="cp7-lamp-caption" style="font-family:var(--font-serif); font-size:32px; color:var(--ink-dim); margin-top:6px;">
+          ஒரு கணம் தரையைத் தொட்டு வணங்குங்கள்
+        </div>
+        <div id="cp7-mantra-1" class="cp7-mantra" style="margin-top:12px;">ஓம் நமசிவாய</div>
+        <div id="cp7-mantra-2" class="cp7-mantra" style="font-size:46px; color:var(--ink); margin-top:6px;">ஹர ஹர மகாதேவ</div>
+      </div>
+
+      <!-- Scene 7D (66.5s - 79.85s): Closing Reflection & Comment Prompt -->
+      <div id="cp7-s4" class="scene-layer">
+        <div class="sacred-card" style="max-width:1220px; text-align:center; padding:54px 66px; border-color:rgba(250,224,156,0.68);">
+          <div class="eyebrow" style="margin-bottom:20px;">உங்கள் அனுபவம்</div>
+          <div class="heading-lg" style="font-size:48px; line-height:1.42; color:var(--ink);">
+            உங்கள் வீட்டில் பூமி பூஜை நினைவு உண்டா?<br />
+            அல்லது குடும்பத்தில் சொல்லப்படும் வாஸ்து கதை உண்டா?
+          </div>
+          <div class="gold-divider" style="margin-top:34px; margin-bottom:28px;"></div>
+          <div class="sacred-pill" style="font-size:30px; padding:14px 40px;">
+            கமெண்டில் பகிருங்கள் • நன்றி
+          </div>
+        </div>
+      </div>
+
+      <div class="vignette"></div>
+    </div>
+
+    <script>
+      (function () {
+        const tl = gsap.timeline({ paused: true });
+        const kit = window.__VASTU_KIT;
+        kit.addDustField(tl, document.getElementById("cp7-dust"), { count: 38, seed: 77, duration: 79.85, color: "rgba(255,220,132,0.9)", rise: 260 });
+
+        // Scene 7A: Not Fear -> Humility (0 - 23.4s)
+        kit.sceneWindow(tl, "#cp7-s1", 0.0, 23.4, { enterDur: 0.75, exitDur: 0.6 });
+        kit.reveal(tl, "#cp7-soul-word", 13.9, { dur: 0.9, y: 20 });
+
+        // Scene 7B: Supporting Earth & Guardian (23.4 - 51.5s)
+        kit.sceneWindow(tl, "#cp7-s2", 23.4, 51.5, { enterDur: 0.75, exitDur: 0.6 });
+        tl.fromTo("#cp7-base-grid", { opacity: 0, y: 26 }, { opacity: 1, y: 0, duration: 1.2, ease: "power3.out" }, 28.5);
+        kit.reveal(tl, "#cp7-mercy-pill", 40.3, { dur: 0.8, y: 18 });
+
+        // Scene 7C: Glowing Diya & Sacred Mantra (51.5 - 66.5s)
+        kit.sceneWindow(tl, "#cp7-s3", 51.5, 66.5, { enterDur: 0.85, exitDur: 0.7 });
+        tl.fromTo("#cp7-glow", { scale: 0.82, opacity: 0.65, transformOrigin: "center" }, { scale: 1.18, opacity: 1, duration: 2.2, repeat: 5, yoyo: true, ease: "sine.inOut" }, 51.5);
+        tl.fromTo("#cp7-flame", { scaleY: 0.94, rotation: -2, transformOrigin: "50% 100%" }, { scaleY: 1.08, rotation: 2.5, duration: 0.95, repeat: 14, yoyo: true, ease: "sine.inOut" }, 51.5);
+        gsap.set(["#cp7-lamp-caption", "#cp7-mantra-1", "#cp7-mantra-2"], { opacity: 0, y: 18 });
+        kit.reveal(tl, "#cp7-lamp-caption", 54.6, { dur: 0.75, y: 14 });
+        tl.to("#cp7-lamp-caption", { opacity: 0, duration: 0.45 }, 62.1);
+        kit.reveal(tl, "#cp7-mantra-1", 62.7, { dur: 0.7, y: 16 });
+        kit.reveal(tl, "#cp7-mantra-2", 64.4, { dur: 0.7, y: 16 });
+
+        // Scene 7D: Closing Reflection & End Card (66.5 - 79.85s)
+        kit.sceneWindow(tl, "#cp7-s4", 66.5, 79.85, { enterDur: 0.8, exitDur: 1.6 });
+
+        window.__timelines = window.__timelines || {};
+        window.__timelines["cp7"] = tl;
+        tl.seek(0);
+      })();
+    </script>
+  </body>
+</html>

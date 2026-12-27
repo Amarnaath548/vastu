@@ -1,0 +1,36 @@
+# HyperFrames generated caches, previews & snapshots
+.hyperframes/
+.thumbnails/
+
+# Rendered video outputs
+out/
+renders/
+dist/
+*.mp4
+*.webm
+*.mov
+*.mkv
+
+# Node / dependencies
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Logs & temp files
+*.log
+*.tmp
+*.bak
+
+# Environment & secrets
+.env
+.env.*
+!.env.example
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+Desktop.ini
+.vscode/
+.idea/

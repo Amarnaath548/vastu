@@ -1,0 +1,267 @@
+<!doctype html>
+<html lang="ta">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=1920, height=1080" />
+    <link rel="stylesheet" href="../assets/css/theme.css" />
+    <script src="../assets/js/gsap.min.js"></script>
+    <script src="../assets/js/motion-kit.js"></script>
+    <style>
+      #root {
+        position: relative;
+        width: 1920px;
+        height: 1080px;
+        overflow: hidden;
+        background: #0d0605;
+      }
+      .cp1-bg {
+        background:
+          radial-gradient(ellipse 1100px 680px at 50% 42%, rgba(168, 52, 22, 0.34), transparent 70%),
+          radial-gradient(ellipse 900px 500px at 50% 100%, rgba(230, 150, 52, 0.16), transparent 65%),
+          linear-gradient(180deg, #0b0505 0%, #160907 52%, #0c0705 100%);
+      }
+      .cp1-q-grid {
+        display: flex;
+        gap: 36px;
+        justify-content: center;
+        align-items: stretch;
+        width: 1560px;
+      }
+      .cp1-q-card {
+        flex: 1;
+        text-align: center;
+        padding: 42px 30px;
+      }
+      .cp1-q-num {
+        font-family: var(--font-serif);
+        font-size: 62px;
+        font-weight: 700;
+        color: var(--gold);
+        line-height: 1;
+        margin-bottom: 18px;
+      }
+      .cp1-q-text {
+        font-family: var(--font-serif);
+        font-size: 34px;
+        line-height: 1.42;
+        color: var(--ink);
+        font-weight: 600;
+      }
+    </style>
+  </head>
+  <body>
+    <div id="root" data-composition-id="cp1" data-start="0" data-duration="40.236" data-width="1920" data-height="1080">
+      <div class="bg-radial cp1-bg"></div>
+      <div class="bg-grid-pattern"></div>
+      <div id="cp1-dust" class="particles-layer"></div>
+
+      <!-- Scene 1A (0.0s - 15.8s): Cosmic Battle & Sacred Trident -->
+      <div id="cp1-s1" class="scene-layer">
+        <svg viewBox="0 0 1200 680" width="1200" height="680" style="overflow:visible;">
+          <defs>
+            <radialGradient id="cp1-aura" cx="50%" cy="46%" r="48%">
+              <stop offset="0%" stop-color="#ff8c3a" stop-opacity="0.55" />
+              <stop offset="45%" stop-color="#c93818" stop-opacity="0.22" />
+              <stop offset="100%" stop-color="#0d0605" stop-opacity="0" />
+            </radialGradient>
+            <linearGradient id="cp1-gold" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0%" stop-color="#fff0bc" />
+              <stop offset="50%" stop-color="#e6b85c" />
+              <stop offset="100%" stop-color="#9e6d1c" />
+            </linearGradient>
+            <radialGradient id="cp1-drop-g" cx="35%" cy="30%" r="70%">
+              <stop offset="0%" stop-color="#fff8d6" />
+              <stop offset="45%" stop-color="#f7c85c" />
+              <stop offset="100%" stop-color="#d96a1c" />
+            </radialGradient>
+          </defs>
+
+          <!-- Cosmic shockwave rings -->
+          <circle cx="600" cy="300" r="260" fill="url(#cp1-aura)" />
+          <g transform="translate(600,300)">
+            <g id="cp1-rings">
+              <circle class="cp1-ring1" r="140" fill="none" stroke="rgba(246,186,86,0.45)" stroke-width="1.5" stroke-dasharray="10 8" />
+              <circle class="cp1-ring2" r="215" fill="none" stroke="rgba(217,78,40,0.42)" stroke-width="2" />
+              <circle class="cp1-ring3" r="290" fill="none" stroke="rgba(230,184,92,0.28)" stroke-width="1.2" stroke-dasharray="4 10" />
+              <circle class="cp1-ring4" r="355" fill="none" stroke="rgba(217,78,40,0.18)" stroke-width="1" />
+            </g>
+          </g>
+
+          <!-- Stylized Trishul & Crescent Moon -->
+          <g transform="translate(600,260)">
+            <g id="cp1-trishul">
+              <!-- Crescent moon halo -->
+              <path d="M -92 -42 A 98 98 0 1 0 92 -42 A 80 80 0 1 1 -92 -42 Z" fill="rgba(250,224,156,0.24)" stroke="#e6b85c" stroke-width="1.6" />
+              <!-- Shaft -->
+              <rect x="-5" y="-165" width="10" height="335" rx="5" fill="url(#cp1-gold)" />
+              <!-- Center prong -->
+              <path d="M 0 -205 L -16 -140 L 0 -152 L 16 -140 Z" fill="url(#cp1-gold)" />
+              <!-- Left & right prongs -->
+              <path d="M -78 -148 C -92 -66, -42 -32, 0 -32 C 42 -32, 92 -66, 78 -148 C 72 -92, 38 -56, 0 -56 C -38 -56, -72 -92, -78 -148 Z" fill="url(#cp1-gold)" />
+              <!-- Prong tips -->
+              <path d="M -82 -175 L -92 -136 L -78 -144 L -66 -136 Z" fill="url(#cp1-gold)" />
+              <path d="M 82 -175 L 92 -136 L 78 -144 L 66 -136 Z" fill="url(#cp1-gold)" />
+              <!-- Damaru tie accent -->
+              <polygon points="-28,-2 0,14 28,-2 0,-18" fill="rgba(217,78,40,0.8)" stroke="#fae09c" stroke-width="1.5" />
+            </g>
+          </g>
+
+          <!-- Horizon Earth arc -->
+          <path d="M 40 590 Q 600 500 1160 590" fill="none" stroke="rgba(230,184,92,0.55)" stroke-width="2.5" />
+          <path d="M 40 590 Q 600 500 1160 590 L 1160 660 L 40 660 Z" fill="rgba(24,14,9,0.75)" />
+
+          <!-- Sacred sweat drop falling onto Earth -->
+          <g transform="translate(600, 175)">
+            <g id="cp1-drop" opacity="0">
+              <path d="M 0 -32 C 18 -4, 24 12, 24 24 A 24 24 0 1 1 -24 24 C -24 12, -18 -4, 0 -32 Z" fill="url(#cp1-drop-g)" />
+              <ellipse cx="-7" cy="14" rx="5" ry="9" fill="#ffffff" opacity="0.65" transform="rotate(-18 -7 14)" />
+            </g>
+          </g>
+
+          <!-- Impact ripples on Earth -->
+          <g transform="translate(600,545)">
+            <g id="cp1-splash" opacity="0">
+              <ellipse class="cp1-rip1" rx="34" ry="10" fill="none" stroke="#fae09c" stroke-width="3" />
+              <ellipse class="cp1-rip2" rx="70" ry="20" fill="none" stroke="#e6b85c" stroke-width="2" />
+              <ellipse class="cp1-rip3" rx="120" ry="32" fill="none" stroke="#d94e28" stroke-width="1.5" />
+            </g>
+          </g>
+        </svg>
+      </div>
+
+      <!-- Scene 1B (15.8s - 25.4s): The Titanic Rising Silhouette -->
+      <div id="cp1-s2" class="scene-layer">
+        <svg viewBox="0 0 1200 660" width="1200" height="660" style="overflow:visible;">
+          <defs>
+            <radialGradient id="cp1-eclipse" cx="50%" cy="48%" r="42%">
+              <stop offset="0%" stop-color="#f7be56" stop-opacity="0.72" />
+              <stop offset="52%" stop-color="#d94e28" stop-opacity="0.4" />
+              <stop offset="100%" stop-color="#0b0505" stop-opacity="0" />
+            </radialGradient>
+            <linearGradient id="cp1-giant-grad" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0%" stop-color="#1c0d09" />
+              <stop offset="70%" stop-color="#0c0705" />
+              <stop offset="100%" stop-color="#2c120a" />
+            </linearGradient>
+          </defs>
+          <!-- Glowing sky behind titan -->
+          <circle id="cp1-sun" cx="600" cy="300" r="245" fill="url(#cp1-eclipse)" />
+          <circle cx="600" cy="300" r="205" fill="none" stroke="rgba(250,224,156,0.55)" stroke-width="2" />
+          <circle cx="600" cy="300" r="250" fill="none" stroke="rgba(217,78,40,0.35)" stroke-width="1.5" stroke-dasharray="12 10" />
+
+          <!-- Rising monumental silhouette -->
+          <g transform="translate(600, 560)">
+            <g id="cp1-giant">
+            <!-- Halo glow eyes -->
+            <path d="M -280 0 C -265 -140, -185 -250, -90 -305 C -96 -365, -52 -420, 0 -420 C 52 -420, 96 -365, 90 -305 C 185 -250, 265 -140, 280 0 Z" fill="url(#cp1-giant-grad)" stroke="#e6b85c" stroke-width="2.5" />
+            <!-- Broad shoulders & arms stretching to horizon -->
+            <path d="M -110 -285 C -230 -255, -340 -165, -420 -20" fill="none" stroke="#e6b85c" stroke-width="2" opacity="0.55" />
+            <path d="M 110 -285 C 230 -255, 340 -165, 420 -20" fill="none" stroke="#e6b85c" stroke-width="2" opacity="0.55" />
+            <!-- Third-eye / forehead sacred mark -->
+            <circle cx="0" cy="-355" r="9" fill="#fae09c" />
+            <ellipse cx="-26" cy="-330" rx="11" ry="5" fill="#f7b952" opacity="0.9" />
+            <ellipse cx="26" cy="-330" rx="11" ry="5" fill="#f7b952" opacity="0.9" />
+            <!-- Subtle fire chest mark symbolizing hunger -->
+            <path id="cp1-hunger" d="M 0 -220 C 32 -180, 40 -138, 0 -106 C -40 -138, -32 -180, 0 -220 Z" fill="rgba(240,120,40,0.45)" stroke="#fae09c" stroke-width="1.8" />
+            </g>
+          </g>
+
+          <!-- Earth line -->
+          <rect x="60" y="560" width="1080" height="3" fill="url(#cp1-gold)" opacity="0.85" />
+        </svg>
+
+        <div id="cp1-s2-label" style="position:absolute; top:76px; text-align:center;">
+          <div class="eyebrow">ஒரு துளியின் பிரம்மாண்டம்</div>
+          <div class="heading-md" style="margin-top:8px;">பசியோடு பிறந்த பேருருவம்</div>
+        </div>
+      </div>
+
+      <!-- Scene 1C (25.4s - 34.4s): Three Fundamental Questions -->
+      <div id="cp1-s3" class="scene-layer">
+        <div class="eyebrow" style="margin-bottom:26px;">மூன்று கேள்விகள்</div>
+        <div class="cp1-q-grid">
+          <div id="cp1-q1" class="sacred-card cp1-q-card">
+            <div class="cp1-q-num">01</div>
+            <div class="cp1-q-text">இவன் யார்?</div>
+          </div>
+          <div id="cp1-q2" class="sacred-card cp1-q-card">
+            <div class="cp1-q-num">02</div>
+            <div class="cp1-q-text">இவனை ஏன் தேவர்கள் அடக்கினார்கள்?</div>
+          </div>
+          <div id="cp1-q3" class="sacred-card cp1-q-card">
+            <div class="cp1-q-num">03</div>
+            <div class="cp1-q-text">ஒவ்வொரு வீட்டிலும் இவனுக்கு ஏன் வழிபாடு?</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Scene 1D (34.4s - 40.24s): Main Documentary Title Reveal -->
+      <div id="cp1-s4" class="scene-layer">
+        <svg id="cp1-title-orn" viewBox="0 0 600 90" width="520" height="78" style="margin-bottom:14px;">
+          <line x1="20" y1="45" x2="240" y2="45" stroke="#e6b85c" stroke-width="1.5" />
+          <line x1="360" y1="45" x2="580" y2="45" stroke="#e6b85c" stroke-width="1.5" />
+          <rect x="276" y="21" width="48" height="48" fill="none" stroke="#fae09c" stroke-width="2" transform="rotate(45 300 45)" />
+          <circle cx="300" cy="45" r="8" fill="#fae09c" />
+        </svg>
+        <div class="eyebrow" style="margin-bottom:18px;">வாஸ்து சாஸ்திரத்தின் மூலக்கதை</div>
+        <h1 class="heading-xl" style="text-align:center; font-size:94px;">வாஸ்து புருஷன்</h1>
+        <div class="gold-divider" style="margin-top:26px; width:460px;"></div>
+        <div class="body-ta" style="margin-top:22px; color:var(--gold-bright); letter-spacing:0.08em; font-size:28px;">
+          The Untold Origin of Sacred Space
+        </div>
+      </div>
+
+      <div class="vignette"></div>
+    </div>
+
+    <script>
+      (function () {
+        const tl = gsap.timeline({ paused: true });
+        const kit = window.__VASTU_KIT;
+        const dust = document.getElementById("cp1-dust");
+        kit.addDustField(tl, dust, { count: 34, seed: 11, duration: 40.236, color: "rgba(255,196,106,0.9)", rise: 220 });
+
+        // Scene 1A: Battle & Falling Sweat Drop (VO starts at 0.5s)
+        kit.sceneWindow(tl, "#cp1-s1", 0.0, 15.8, { enterDur: 0.9, exitDur: 0.7 });
+        tl.fromTo("#cp1-trishul", { opacity: 0, scale: 0.88, y: 24 }, { opacity: 1, scale: 1, y: 0, duration: 1.4, ease: "power3.out" }, 0.3);
+        tl.fromTo("#cp1-rings", { scale: 0.75, opacity: 0.4, rotation: 0, svgOrigin: "0 0" }, { scale: 1.12, opacity: 0.95, rotation: 48, duration: 15.5, ease: "none" }, 0.0);
+
+        // Sweat drop cue: SRT 11.158s -> comp 11.66s falls to horizon at 14.2s
+        gsap.set("#cp1-drop", { opacity: 0, y: 0, scale: 0.6, transformOrigin: "center" });
+        tl.to("#cp1-drop", { opacity: 1, scale: 1.15, duration: 0.65, ease: "power2.out" }, 11.2);
+        tl.to("#cp1-drop", { y: 365, scale: 0.9, duration: 2.35, ease: "power2.in" }, 12.0);
+        tl.to("#cp1-drop", { opacity: 0, scale: 0.2, duration: 0.25 }, 14.35);
+
+        // Earth impact ripples
+        gsap.set("#cp1-splash", { opacity: 0 });
+        tl.to("#cp1-splash", { opacity: 1, duration: 0.15 }, 14.25);
+        tl.fromTo(".cp1-rip1", { scale: 0.2, opacity: 1, transformOrigin: "center" }, { scale: 2.8, opacity: 0, duration: 1.4, ease: "power2.out" }, 14.25);
+        tl.fromTo(".cp1-rip2", { scale: 0.2, opacity: 0.9, transformOrigin: "center" }, { scale: 2.4, opacity: 0, duration: 1.5, ease: "power2.out" }, 14.4);
+        tl.fromTo(".cp1-rip3", { scale: 0.2, opacity: 0.75, transformOrigin: "center" }, { scale: 2.0, opacity: 0, duration: 1.6, ease: "power2.out" }, 14.55);
+
+        // Scene 1B: Rising Titan (15.8 - 25.4s)
+        kit.sceneWindow(tl, "#cp1-s2", 15.8, 25.4, { enterDur: 0.85, exitDur: 0.65 });
+        tl.fromTo("#cp1-giant", { y: 120, scale: 0.86, opacity: 0.2, transformOrigin: "50% 100%" }, { y: 0, scale: 1.03, opacity: 1, duration: 6.2, ease: "power2.out" }, 16.0);
+        tl.fromTo("#cp1-sun", { scale: 0.72, opacity: 0.4, transformOrigin: "center" }, { scale: 1.16, opacity: 1, duration: 9.0, ease: "sine.inOut" }, 15.8);
+        tl.fromTo("#cp1-hunger", { scale: 0.85, opacity: 0.3, transformOrigin: "center" }, { scale: 1.25, opacity: 0.95, duration: 1.5, repeat: 2, yoyo: true, ease: "sine.inOut" }, 21.8);
+        kit.reveal(tl, "#cp1-s2-label", 16.3, { dur: 0.8, y: -16 });
+
+        // Scene 1C: Three Questions (25.4 - 34.4s)
+        // SRT q1: 25.067->25.57, q2: 26.347->26.85, q3: 29.202->29.70
+        kit.sceneWindow(tl, "#cp1-s3", 25.2, 34.5, { enterDur: 0.5, exitDur: 0.6 });
+        gsap.set(["#cp1-q1", "#cp1-q2", "#cp1-q3"], { opacity: 0, y: 36, scale: 0.94 });
+        kit.reveal(tl, "#cp1-q1", 25.55, { dur: 0.65, y: 32 });
+        kit.reveal(tl, "#cp1-q2", 26.85, { dur: 0.65, y: 32 });
+        kit.reveal(tl, "#cp1-q3", 29.70, { dur: 0.65, y: 32 });
+
+        // Scene 1D: Title Reveal (34.4 - 40.236s)
+        kit.sceneWindow(tl, "#cp1-s4", 34.5, 40.236, { enterDur: 0.9, exitDur: 0.55 });
+        tl.fromTo("#cp1-title-orn", { scaleX: 0.25, opacity: 0, transformOrigin: "center" }, { scaleX: 1, opacity: 1, duration: 1.0, ease: "power3.out" }, 34.8);
+
+        window.__timelines = window.__timelines || {};
+        window.__timelines["cp1"] = tl;
+        tl.seek(0);
+      })();
+    </script>
+  </body>
+</html>

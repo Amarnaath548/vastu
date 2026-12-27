@@ -1,0 +1,278 @@
+<!doctype html>
+<html lang="ta">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=1920, height=1080" />
+    <link rel="stylesheet" href="../assets/css/theme.css" />
+    <script src="../assets/js/gsap.min.js"></script>
+    <script src="../assets/js/motion-kit.js"></script>
+    <style>
+      #root {
+        position: relative;
+        width: 1920px;
+        height: 1080px;
+        overflow: hidden;
+        background: #090c18;
+      }
+      .cp2-bg {
+        background:
+          radial-gradient(ellipse 1000px 640px at 50% 42%, rgba(235, 152, 42, 0.22), transparent 68%),
+          radial-gradient(ellipse 1200px 700px at 20% 20%, rgba(58, 92, 168, 0.22), transparent 65%),
+          linear-gradient(180deg, #070a14 0%, #101428 55%, #0b0a12 100%);
+      }
+      .cp2-scrolls {
+        display: flex;
+        gap: 40px;
+        width: 1580px;
+        justify-content: center;
+      }
+      .cp2-scroll-card {
+        flex: 1;
+        text-align: center;
+        padding: 40px 28px;
+        border-color: rgba(244, 209, 122, 0.5);
+        background: linear-gradient(175deg, rgba(44, 32, 18, 0.88), rgba(16, 14, 20, 0.94));
+      }
+      .cp2-scroll-tag {
+        font-size: 20px;
+        color: var(--gold);
+        letter-spacing: 0.14em;
+        margin-bottom: 14px;
+      }
+      .cp2-scroll-name {
+        font-family: var(--font-serif);
+        font-size: 38px;
+        font-weight: 700;
+        color: var(--ink);
+        line-height: 1.3;
+      }
+      .cp2-scroll-sub {
+        margin-top: 12px;
+        font-size: 24px;
+        color: var(--ink-dim);
+      }
+      .cp2-quote-box {
+        max-width: 1280px;
+        text-align: center;
+        padding: 44px 58px;
+        border-color: rgba(250, 224, 156, 0.55);
+      }
+    </style>
+  </head>
+  <body>
+    <div id="root" data-composition-id="cp2" data-start="0" data-duration="71.000" data-width="1920" data-height="1080">
+      <div class="bg-radial cp2-bg"></div>
+      <div class="bg-grid-pattern"></div>
+      <div id="cp2-dust" class="particles-layer"></div>
+
+      <!-- Scene 2A (0.0s - 18.2s): Ancient Scripture Sources -->
+      <div id="cp2-s1" class="scene-layer">
+        <div class="sacred-pill" style="margin-bottom:32px;">அத்தியாயம் 02 • புராண ஆதாரங்கள்</div>
+        <div class="cp2-scrolls">
+          <div id="cp2-sc1" class="sacred-card cp2-scroll-card">
+            <svg viewBox="0 0 120 60" width="110" height="55" style="margin-bottom:16px;">
+              <rect x="10" y="14" width="100" height="32" rx="6" fill="none" stroke="#e6b85c" stroke-width="2" />
+              <line x1="26" y1="26" x2="94" y2="26" stroke="#fae09c" stroke-width="1.8" />
+              <line x1="26" y1="35" x2="78" y2="35" stroke="#c9b796" stroke-width="1.4" />
+            </svg>
+            <div class="cp2-scroll-tag">புராணம் I</div>
+            <div class="cp2-scroll-name">மத்ஸ்ய புராணம்</div>
+            <div class="cp2-scroll-sub">Matsya Purana</div>
+          </div>
+          <div id="cp2-sc2" class="sacred-card cp2-scroll-card">
+            <svg viewBox="0 0 120 60" width="110" height="55" style="margin-bottom:16px;">
+              <rect x="10" y="14" width="100" height="32" rx="6" fill="none" stroke="#f09b2c" stroke-width="2" />
+              <path d="M 60 18 C 72 28, 72 38, 60 44 C 48 38, 48 28, 60 18 Z" fill="rgba(240,155,44,0.45)" stroke="#fae09c" stroke-width="1.4" />
+            </svg>
+            <div class="cp2-scroll-tag">புராணம் II</div>
+            <div class="cp2-scroll-name">அக்னி புராணம்</div>
+            <div class="cp2-scroll-sub">Agni Purana</div>
+          </div>
+          <div id="cp2-sc3" class="sacred-card cp2-scroll-card">
+            <svg viewBox="0 0 120 60" width="110" height="55" style="margin-bottom:16px;">
+              <rect x="10" y="14" width="100" height="32" rx="6" fill="none" stroke="#e6b85c" stroke-width="2" />
+              <circle cx="60" cy="30" r="10" fill="none" stroke="#fae09c" stroke-width="1.8" />
+              <line x1="22" y1="30" x2="44" y2="30" stroke="#e6b85c" stroke-width="1.4" />
+              <line x1="76" y1="30" x2="98" y2="30" stroke="#e6b85c" stroke-width="1.4" />
+            </svg>
+            <div class="cp2-scroll-tag">வராகமிகிரர்</div>
+            <div class="cp2-scroll-name">பிருஹத் சம்ஹிதை</div>
+            <div class="cp2-scroll-sub">Brihat Samhita</div>
+          </div>
+        </div>
+        <div id="cp2-variant-note" class="sacred-pill" style="margin-top:40px; font-size:24px; color:var(--ink-dim);">
+          சில பிரதிகளில் சிவனின் வியர்வை · வேறு சில சொல்லல்களில் மாறுபட்ட தோற்றம்
+        </div>
+      </div>
+
+      <!-- Scene 2B (18.2s - 37.6s): Unquenchable Hunger & Deep Penance -->
+      <div id="cp2-s2" class="scene-layer">
+        <svg viewBox="0 0 1100 620" width="1100" height="620" style="overflow:visible;">
+          <defs>
+            <radialGradient id="cp2-tapas-glow" cx="50%" cy="50%" r="48%">
+              <stop offset="0%" stop-color="#ffd570" stop-opacity="0.65" />
+              <stop offset="45%" stop-color="#f08c2b" stop-opacity="0.28" />
+              <stop offset="100%" stop-color="#090c18" stop-opacity="0" />
+            </radialGradient>
+          </defs>
+          <circle id="cp2-aura-fill" cx="550" cy="300" r="240" fill="url(#cp2-tapas-glow)" />
+
+          <!-- Rotating meditation mandala rings -->
+          <g transform="translate(550,300)">
+            <g id="cp2-med-rings">
+              <circle r="135" fill="none" stroke="rgba(250,224,156,0.55)" stroke-width="1.8" stroke-dasharray="14 8" />
+              <circle r="195" fill="none" stroke="rgba(240,155,44,0.45)" stroke-width="2" />
+              <circle r="255" fill="none" stroke="rgba(230,184,92,0.3)" stroke-width="1.5" stroke-dasharray="6 12" />
+            </g>
+          </g>
+
+          <!-- Abstract hunger flames (early part of scene) -->
+          <g transform="translate(550,430)">
+            <g id="cp2-flames" opacity="0">
+              <path d="M -180 0 C -175 -110, -110 -150, -90 -240 C -55 -150, -40 -100, -40 0 Z" fill="rgba(217,78,40,0.45)" />
+              <path d="M 180 0 C 175 -110, 110 -150, 90 -240 C 55 -150, 40 -100, 40 0 Z" fill="rgba(217,78,40,0.45)" />
+              <path d="M -90 0 C -85 -150, -25 -220, 0 -310 C 25 -220, 85 -150, 90 0 Z" fill="rgba(240,155,44,0.38)" />
+            </g>
+          </g>
+
+          <!-- Lotus seat + meditating silhouette -->
+          <g id="cp2-yogi" transform="translate(550, 380)">
+            <!-- Lotus petals -->
+            <path d="M -130 50 C -90 12, -45 10, 0 42 C 45 10, 90 12, 130 50 C 80 72, -80 72, -130 50 Z" fill="rgba(230,184,92,0.22)" stroke="#fae09c" stroke-width="2" />
+            <path d="M -78 48 C -52 0, -20 0, 0 36 C 20 0, 52 0, 78 48 Z" fill="rgba(250,224,156,0.25)" stroke="#e6b85c" stroke-width="1.6" />
+            <!-- Meditating form -->
+            <path d="M -68 38 C -60 -35, -38 -88, -22 -118 C -30 -145, -18 -176, 0 -176 C 18 -176, 30 -145, 22 -118 C 38 -88, 60 -35, 68 38 Z" fill="#12101a" stroke="#fae09c" stroke-width="2.2" />
+            <!-- Crown radiance -->
+            <circle cx="0" cy="-148" r="7" fill="#fae09c" />
+          </g>
+        </svg>
+
+        <div id="cp2-s2-phase1" style="position:absolute; top:74px; text-align:center;">
+          <div class="eyebrow">அடங்காத பசி</div>
+          <div class="heading-md" style="margin-top:6px;">போரின் ரத்தமும் அடக்கவில்லை</div>
+        </div>
+        <div id="cp2-s2-phase2" style="position:absolute; top:74px; text-align:center; opacity:0;">
+          <div class="eyebrow">கடும் தவம்</div>
+          <div class="heading-md" style="margin-top:6px;">பல ஆண்டுகள் அசையாமல் நின்றான்</div>
+        </div>
+      </div>
+
+      <!-- Scene 2C (37.6s - 54.0s): The Terrifying Boon -->
+      <div id="cp2-s3" class="scene-layer">
+        <div class="eyebrow" style="margin-bottom:22px;">மகாதேவனின் வரம்</div>
+        <div id="cp2-boon-card" class="sacred-card cp2-quote-box">
+          <div style="font-family:var(--font-serif); font-size:50px; line-height:1.4; color:var(--gold-bright); font-weight:700;">
+            “இந்த மூன்று உலகங்களையும்<br />விழுங்கும் சக்தியை எனக்குத் தாருங்கள்”
+          </div>
+          <div class="gold-divider" style="margin-top:30px; margin-bottom:26px;"></div>
+          <div id="cp2-boon-reply" style="font-family:var(--font-serif); font-size:44px; color:var(--ink); font-weight:700;">
+            “அப்படியே ஆகட்டும்” — மகாதேவன்
+          </div>
+        </div>
+
+        <!-- Three cosmic spheres representing the three worlds -->
+        <div id="cp2-worlds" style="display:flex; gap:90px; margin-top:44px; align-items:center;">
+          <div style="text-align:center;">
+            <svg viewBox="0 0 110 110" width="96" height="96">
+              <circle cx="55" cy="55" r="44" fill="rgba(77,125,184,0.28)" stroke="#fae09c" stroke-width="2" />
+              <ellipse cx="55" cy="55" rx="44" ry="16" fill="none" stroke="rgba(250,224,156,0.5)" stroke-width="1.5" />
+            </svg>
+            <div style="font-size:24px; color:var(--ink-dim); margin-top:6px;">விண்</div>
+          </div>
+          <div style="text-align:center;">
+            <svg viewBox="0 0 110 110" width="96" height="96">
+              <circle cx="55" cy="55" r="44" fill="rgba(230,184,92,0.28)" stroke="#fae09c" stroke-width="2" />
+              <ellipse cx="55" cy="55" rx="44" ry="16" fill="none" stroke="rgba(250,224,156,0.5)" stroke-width="1.5" />
+            </svg>
+            <div style="font-size:24px; color:var(--ink-dim); margin-top:6px;">மண்</div>
+          </div>
+          <div style="text-align:center;">
+            <svg viewBox="0 0 110 110" width="96" height="96">
+              <circle cx="55" cy="55" r="44" fill="rgba(217,78,40,0.28)" stroke="#fae09c" stroke-width="2" />
+              <ellipse cx="55" cy="55" rx="44" ry="16" fill="none" stroke="rgba(250,224,156,0.5)" stroke-width="1.5" />
+            </svg>
+            <div style="font-size:24px; color:var(--ink-dim); margin-top:6px;">பாதாளம்</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Scene 2D (54.0s - 71.0s): Threatening Cosmic Expansion -->
+      <div id="cp2-s4" class="scene-layer">
+        <svg viewBox="0 0 1200 660" width="1200" height="660" style="overflow:visible;">
+          <defs>
+            <radialGradient id="cp2-exp-glow" cx="50%" cy="50%" r="50%">
+              <stop offset="0%" stop-color="#ffaa3c" stop-opacity="0.65" />
+              <stop offset="48%" stop-color="#d94e28" stop-opacity="0.28" />
+              <stop offset="100%" stop-color="#090c18" stop-opacity="0" />
+            </radialGradient>
+          </defs>
+          <circle id="cp2-exp-aura" cx="600" cy="330" r="300" fill="url(#cp2-exp-glow)" />
+          <g transform="translate(600,330)">
+            <g id="cp2-exp-rings">
+              <circle r="160" fill="none" stroke="rgba(250,224,156,0.55)" stroke-width="2" />
+              <circle r="240" fill="none" stroke="rgba(240,155,44,0.42)" stroke-width="2" stroke-dasharray="14 10" />
+              <circle r="320" fill="none" stroke="rgba(217,78,40,0.38)" stroke-width="2" />
+            </g>
+          </g>
+          <!-- Giant eclipsing horizon & sky -->
+          <g transform="translate(600,330)">
+            <g id="cp2-eclipse-form">
+              <path d="M -320 220 C -290 -30, -170 -195, -72 -225 C -66 -282, -36 -312, 0 -312 C 36 -312, 66 -282, 72 -225 C 170 -195, 290 -30, 320 220 Z" fill="#0d090b" stroke="#fae09c" stroke-width="2.5" />
+              <ellipse cx="-24" cy="-255" rx="10" ry="5" fill="#ffcf6b" />
+              <ellipse cx="24" cy="-255" rx="10" ry="5" fill="#ffcf6b" />
+              <!-- Small earth circle dwarfed beneath -->
+              <circle cx="0" cy="185" r="54" fill="rgba(77,125,184,0.32)" stroke="#4da39c" stroke-width="2" />
+            </g>
+          </g>
+        </svg>
+        <div id="cp2-s4-title" style="position:absolute; top:76px; text-align:center;">
+          <div class="eyebrow" style="color:var(--vermilion);">மூவுலகுக்கும் அச்சுறுத்தல்</div>
+          <div class="heading-md" style="margin-top:8px;">வானத்தையும் பூமியையும் மறைத்த பேருருவம்</div>
+        </div>
+      </div>
+
+      <div class="vignette"></div>
+    </div>
+
+    <script>
+      (function () {
+        const tl = gsap.timeline({ paused: true });
+        const kit = window.__VASTU_KIT;
+        kit.addDustField(tl, document.getElementById("cp2-dust"), { count: 32, seed: 22, duration: 71.0, color: "rgba(250,218,132,0.85)", rise: 240 });
+
+        // Scene 2A: Scriptures (VO offset = 0.50s)
+        kit.sceneWindow(tl, "#cp2-s1", 0.0, 18.2, { enterDur: 0.75, exitDur: 0.65 });
+        gsap.set(["#cp2-sc1", "#cp2-sc2", "#cp2-sc3", "#cp2-variant-note"], { opacity: 0, y: 28 });
+        kit.reveal(tl, "#cp2-sc1", 0.55, { dur: 0.75, y: 30 });
+        kit.reveal(tl, "#cp2-sc2", 3.45, { dur: 0.75, y: 30 });
+        kit.reveal(tl, "#cp2-sc3", 4.80, { dur: 0.75, y: 30 });
+        kit.reveal(tl, "#cp2-variant-note", 10.3, { dur: 0.7, y: 18 });
+
+        // Scene 2B: Hunger (18.2-25.5) -> Penance (25.5-37.6)
+        kit.sceneWindow(tl, "#cp2-s2", 18.2, 37.6, { enterDur: 0.7, exitDur: 0.65 });
+        tl.fromTo("#cp2-med-rings", { rotation: 0, scale: 0.88 }, { rotation: 75, scale: 1.08, duration: 19.2, ease: "none" }, 18.2);
+        tl.fromTo("#cp2-flames", { opacity: 0, scale: 0.85, transformOrigin: "50% 100%" }, { opacity: 1, scale: 1.08, duration: 1.2, ease: "power2.out" }, 18.6);
+        tl.to("#cp2-flames", { opacity: 0.14, scale: 0.92, duration: 2.0, ease: "power2.inOut" }, 25.4);
+        tl.to("#cp2-s2-phase1", { opacity: 0, duration: 0.5 }, 25.3);
+        tl.fromTo("#cp2-s2-phase2", { opacity: 0, y: -12 }, { opacity: 1, y: 0, duration: 0.7 }, 25.8);
+        tl.fromTo("#cp2-aura-fill", { scale: 0.75, opacity: 0.45, transformOrigin: "center" }, { scale: 1.28, opacity: 1, duration: 8.2, ease: "sine.inOut" }, 26.2);
+
+        // Scene 2C: Boon Quote (37.6 - 54.0)
+        kit.sceneWindow(tl, "#cp2-s3", 37.6, 54.0, { enterDur: 0.7, exitDur: 0.6 });
+        gsap.set(["#cp2-boon-reply", "#cp2-worlds"], { opacity: 0, y: 20 });
+        kit.reveal(tl, "#cp2-worlds", 39.8, { dur: 0.8, y: 22 });
+        kit.reveal(tl, "#cp2-boon-reply", 46.6, { dur: 0.8, y: 18 });
+
+        // Scene 2D: Giant Expansion (54.0 - 71.0)
+        kit.sceneWindow(tl, "#cp2-s4", 54.0, 71.0, { enterDur: 0.75, exitDur: 0.65 });
+        tl.fromTo("#cp2-eclipse-form", { scale: 0.72, y: 70, transformOrigin: "50% 80%" }, { scale: 1.08, y: 0, duration: 12.0, ease: "power2.out" }, 54.2);
+        tl.fromTo("#cp2-exp-rings", { rotation: 0, scale: 0.7 }, { rotation: -42, scale: 1.25, duration: 16.5, ease: "none" }, 54.0);
+        kit.reveal(tl, "#cp2-s4-title", 55.0, { dur: 0.8, y: -14 });
+
+        window.__timelines = window.__timelines || {};
+        window.__timelines["cp2"] = tl;
+        tl.seek(0);
+      })();
+    </script>
+  </body>
+</html>
