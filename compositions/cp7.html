@@ -143,6 +143,7 @@
       (function () {
         const tl = gsap.timeline({ paused: true });
         const kit = window.__VASTU_KIT;
+        kit.addAtmosphere(tl, "cp7-dust", { id: "cp7-atm", duration: 79.850 });
         kit.addDustField(tl, document.getElementById("cp7-dust"), { count: 38, seed: 77, duration: 79.85, color: "rgba(255,220,132,0.9)", rise: 260 });
 
         // Scene 7A: Not Fear -> Humility (0 - 23.4s)

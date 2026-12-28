@@ -90,19 +90,21 @@
           <!-- Stylized Trishul & Crescent Moon -->
           <g transform="translate(600,260)">
             <g id="cp1-trishul">
-              <!-- Crescent moon halo -->
-              <path d="M -92 -42 A 98 98 0 1 0 92 -42 A 80 80 0 1 1 -92 -42 Z" fill="rgba(250,224,156,0.24)" stroke="#e6b85c" stroke-width="1.6" />
-              <!-- Shaft -->
-              <rect x="-5" y="-165" width="10" height="335" rx="5" fill="url(#cp1-gold)" />
-              <!-- Center prong -->
-              <path d="M 0 -205 L -16 -140 L 0 -152 L 16 -140 Z" fill="url(#cp1-gold)" />
-              <!-- Left & right prongs -->
-              <path d="M -78 -148 C -92 -66, -42 -32, 0 -32 C 42 -32, 92 -66, 78 -148 C 72 -92, 38 -56, 0 -56 C -38 -56, -72 -92, -78 -148 Z" fill="url(#cp1-gold)" />
-              <!-- Prong tips -->
-              <path d="M -82 -175 L -92 -136 L -78 -144 L -66 -136 Z" fill="url(#cp1-gold)" />
-              <path d="M 82 -175 L 92 -136 L 78 -144 L 66 -136 Z" fill="url(#cp1-gold)" />
-              <!-- Damaru tie accent -->
-              <polygon points="-28,-2 0,14 28,-2 0,-18" fill="rgba(217,78,40,0.8)" stroke="#fae09c" stroke-width="1.5" />
+              <g fill="url(#cp1-gold)" stroke="#5a3408" stroke-width="2" stroke-linejoin="round">
+                <rect x="-7" y="-70" width="14" height="300" rx="7" />
+                <!-- centre blade -->
+                <path d="M 0 -250 C 34 -205 30 -172 10 -148 L 8 -60 L -8 -60 L -10 -148 C -30 -172 -34 -205 0 -250 Z" />
+                <!-- side prongs -->
+                <path d="M -10 -62 C -84 -62 -118 -112 -100 -176 C -96 -190 -98 -204 -112 -222 C -70 -204 -62 -176 -70 -150 C -82 -112 -54 -92 -8 -94 Z" />
+                <path d="M 10 -62 C 84 -62 118 -112 100 -176 C 96 -190 98 -204 112 -222 C 70 -204 62 -176 70 -150 C 82 -112 54 -92 8 -94 Z" />
+                <!-- damaru -->
+                <path d="M -44 -30 L 44 12 L 44 -30 L -44 12 Z" fill="#b8431c" stroke="#fae09c" />
+                <rect x="-16" y="-62" width="32" height="14" rx="4" />
+                <rect x="-13" y="120" width="26" height="10" rx="3" />
+                <path d="M 0 258 L -10 228 L 10 228 Z" />
+              </g>
+              <path d="M 0 -232 V -66" stroke="#fff6d2" stroke-width="3" opacity="0.8" />
+              <path d="M -26 -20 C -70 10 -52 60 -84 96 M 26 -20 C 70 10 52 60 84 96" fill="none" stroke="#d94e28" stroke-width="4" stroke-linecap="round" />
             </g>
           </g>
 
@@ -151,19 +153,7 @@
 
           <!-- Rising monumental silhouette -->
           <g transform="translate(600, 560)">
-            <g id="cp1-giant">
-            <!-- Halo glow eyes -->
-            <path d="M -280 0 C -265 -140, -185 -250, -90 -305 C -96 -365, -52 -420, 0 -420 C 52 -420, 96 -365, 90 -305 C 185 -250, 265 -140, 280 0 Z" fill="url(#cp1-giant-grad)" stroke="#e6b85c" stroke-width="2.5" />
-            <!-- Broad shoulders & arms stretching to horizon -->
-            <path d="M -110 -285 C -230 -255, -340 -165, -420 -20" fill="none" stroke="#e6b85c" stroke-width="2" opacity="0.55" />
-            <path d="M 110 -285 C 230 -255, 340 -165, 420 -20" fill="none" stroke="#e6b85c" stroke-width="2" opacity="0.55" />
-            <!-- Third-eye / forehead sacred mark -->
-            <circle cx="0" cy="-355" r="9" fill="#fae09c" />
-            <ellipse cx="-26" cy="-330" rx="11" ry="5" fill="#f7b952" opacity="0.9" />
-            <ellipse cx="26" cy="-330" rx="11" ry="5" fill="#f7b952" opacity="0.9" />
-            <!-- Subtle fire chest mark symbolizing hunger -->
-            <path id="cp1-hunger" d="M 0 -220 C 32 -180, 40 -138, 0 -106 C -40 -138, -32 -180, 0 -220 Z" fill="rgba(240,120,40,0.45)" stroke="#fae09c" stroke-width="1.8" />
-            </g>
+            <g id="cp1-giant"></g>
           </g>
 
           <!-- Earth line -->
@@ -218,7 +208,9 @@
       (function () {
         const tl = gsap.timeline({ paused: true });
         const kit = window.__VASTU_KIT;
+        document.getElementById("cp1-giant").innerHTML = kit.titan("cp1-titan");
         const dust = document.getElementById("cp1-dust");
+        kit.addAtmosphere(tl, "cp1-dust", { id: "cp1-atm", duration: 40.236 });
         kit.addDustField(tl, dust, { count: 34, seed: 11, duration: 40.236, color: "rgba(255,196,106,0.9)", rise: 220 });
 
         // Scene 1A: Battle & Falling Sweat Drop (VO starts at 0.5s)

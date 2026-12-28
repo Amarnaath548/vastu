@@ -140,10 +140,16 @@
             <!-- Lotus petals -->
             <path d="M -130 50 C -90 12, -45 10, 0 42 C 45 10, 90 12, 130 50 C 80 72, -80 72, -130 50 Z" fill="rgba(230,184,92,0.22)" stroke="#fae09c" stroke-width="2" />
             <path d="M -78 48 C -52 0, -20 0, 0 36 C 20 0, 52 0, 78 48 Z" fill="rgba(250,224,156,0.25)" stroke="#e6b85c" stroke-width="1.6" />
-            <!-- Meditating form -->
-            <path d="M -68 38 C -60 -35, -38 -88, -22 -118 C -30 -145, -18 -176, 0 -176 C 18 -176, 30 -145, 22 -118 C 38 -88, 60 -35, 68 38 Z" fill="#12101a" stroke="#fae09c" stroke-width="2.2" />
-            <!-- Crown radiance -->
-            <circle cx="0" cy="-148" r="7" fill="#fae09c" />
+            <!-- Meditating form: seated, hands in lap -->
+            <g fill="#1a0d0a" stroke="#fae09c" stroke-width="2.2" stroke-linejoin="round">
+              <path d="M -112 36 C -106 6 -70 -4 -42 2 L 42 2 C 70 -4 106 6 112 36 C 70 54 -70 54 -112 36 Z" />
+              <path d="M -34 8 C -36 -30 -42 -62 -58 -86 C -50 -112 -26 -112 -13 -120 L 13 -120 C 26 -112 50 -112 58 -86 C 42 -62 36 -30 34 8 Z" />
+              <path d="M -56 -90 C -74 -52 -78 -18 -70 2 C -50 20 -20 24 0 16 C 20 24 50 20 70 2 C 78 -18 74 -52 56 -90 C 56 -58 52 -30 46 -10 C 30 2 14 -2 0 2 C -14 -2 -30 2 -46 -10 C -52 -30 -56 -58 -56 -90 Z" />
+              <ellipse cx="0" cy="-141" rx="21" ry="25" />
+              <path d="M -18 -158 C -22 -178 -10 -184 -9 -194 C -3 -202 3 -202 9 -194 C 10 -184 22 -178 18 -158 Z" />
+            </g>
+            <path d="M -28 -108 Q 0 -66 28 -108" fill="none" stroke="#e6b85c" stroke-width="2" />
+            <circle cx="0" cy="-150" r="4" fill="#fae09c" />
           </g>
         </svg>
 
@@ -217,9 +223,7 @@
           <!-- Giant eclipsing horizon & sky -->
           <g transform="translate(600,330)">
             <g id="cp2-eclipse-form">
-              <path d="M -320 220 C -290 -30, -170 -195, -72 -225 C -66 -282, -36 -312, 0 -312 C 36 -312, 66 -282, 72 -225 C 170 -195, 290 -30, 320 220 Z" fill="#0d090b" stroke="#fae09c" stroke-width="2.5" />
-              <ellipse cx="-24" cy="-255" rx="10" ry="5" fill="#ffcf6b" />
-              <ellipse cx="24" cy="-255" rx="10" ry="5" fill="#ffcf6b" />
+              <g id="cp2-titan" transform="translate(0,220) scale(1.18)"></g>
               <!-- Small earth circle dwarfed beneath -->
               <circle cx="0" cy="185" r="54" fill="rgba(77,125,184,0.32)" stroke="#4da39c" stroke-width="2" />
             </g>
@@ -238,6 +242,8 @@
       (function () {
         const tl = gsap.timeline({ paused: true });
         const kit = window.__VASTU_KIT;
+        kit.addAtmosphere(tl, "cp2-dust", { id: "cp2-atm", duration: 71.000 });
+        document.getElementById("cp2-titan").innerHTML = kit.titan("cp2-t");
         kit.addDustField(tl, document.getElementById("cp2-dust"), { count: 32, seed: 22, duration: 71.0, color: "rgba(250,218,132,0.85)", rise: 240 });
 
         // Scene 2A: Scriptures (VO offset = 0.50s)
@@ -250,7 +256,7 @@
 
         // Scene 2B: Hunger (18.2-25.5) -> Penance (25.5-37.6)
         kit.sceneWindow(tl, "#cp2-s2", 18.2, 37.6, { enterDur: 0.7, exitDur: 0.65 });
-        tl.fromTo("#cp2-med-rings", { rotation: 0, scale: 0.88 }, { rotation: 75, scale: 1.08, duration: 19.2, ease: "none" }, 18.2);
+        tl.fromTo("#cp2-med-rings", { rotation: 0, scale: 0.88, svgOrigin: "0 0" }, { rotation: 75, scale: 1.08, duration: 19.2, ease: "none" }, 18.2);
         tl.fromTo("#cp2-flames", { opacity: 0, scale: 0.85, transformOrigin: "50% 100%" }, { opacity: 1, scale: 1.08, duration: 1.2, ease: "power2.out" }, 18.6);
         tl.to("#cp2-flames", { opacity: 0.14, scale: 0.92, duration: 2.0, ease: "power2.inOut" }, 25.4);
         tl.to("#cp2-s2-phase1", { opacity: 0, duration: 0.5 }, 25.3);
@@ -266,7 +272,7 @@
         // Scene 2D: Giant Expansion (54.0 - 71.0)
         kit.sceneWindow(tl, "#cp2-s4", 54.0, 71.0, { enterDur: 0.75, exitDur: 0.65 });
         tl.fromTo("#cp2-eclipse-form", { scale: 0.72, y: 70, transformOrigin: "50% 80%" }, { scale: 1.08, y: 0, duration: 12.0, ease: "power2.out" }, 54.2);
-        tl.fromTo("#cp2-exp-rings", { rotation: 0, scale: 0.7 }, { rotation: -42, scale: 1.25, duration: 16.5, ease: "none" }, 54.0);
+        tl.fromTo("#cp2-exp-rings", { rotation: 0, scale: 0.7, svgOrigin: "0 0" }, { rotation: -42, scale: 1.25, duration: 16.5, ease: "none" }, 54.0);
         kit.reveal(tl, "#cp2-s4-title", 55.0, { dur: 0.8, y: -14 });
 
         window.__timelines = window.__timelines || {};

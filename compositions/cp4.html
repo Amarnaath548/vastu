@@ -156,6 +156,7 @@
       (function () {
         const tl = gsap.timeline({ paused: true });
         const kit = window.__VASTU_KIT;
+        kit.addAtmosphere(tl, "cp4-dust", { id: "cp4-atm", duration: 63.746 });
         kit.addDustField(tl, document.getElementById("cp4-dust"), { count: 28, seed: 44, duration: 63.746, color: "rgba(250,224,162,0.85)", rise: 210 });
 
         // Scene 4A: Lament (0.0 - 31.4s)

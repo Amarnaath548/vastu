@@ -167,6 +167,7 @@
       (function () {
         const tl = gsap.timeline({ paused: true });
         const kit = window.__VASTU_KIT;
+        kit.addAtmosphere(tl, "cp3-dust", { id: "cp3-atm", duration: 48.882 });
         kit.addDustField(tl, document.getElementById("cp3-dust"), { count: 28, seed: 33, duration: 48.882, color: "rgba(240,198,108,0.82)", rise: 190 });
 
         // Build deterministic 9x9 Vastu Purusha Mandala SVG

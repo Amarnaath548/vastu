@@ -167,6 +167,7 @@
       (function () {
         const tl = gsap.timeline({ paused: true });
         const kit = window.__VASTU_KIT;
+        kit.addAtmosphere(tl, "cp5-dust", { id: "cp5-atm", duration: 86.238 });
         kit.addDustField(tl, document.getElementById("cp5-dust"), { count: 28, seed: 55, duration: 86.238, color: "rgba(182,232,226,0.8)", rise: 220 });
 
         // Build 8-direction Ashtadikpala nodes

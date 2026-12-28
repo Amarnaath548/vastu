@@ -172,6 +172,7 @@
       (function () {
         const tl = gsap.timeline({ paused: true });
         const kit = window.__VASTU_KIT;
+        kit.addAtmosphere(tl, "cp6-dust", { id: "cp6-atm", duration: 67.038 });
         kit.addDustField(tl, document.getElementById("cp6-dust"), { count: 28, seed: 66, duration: 67.038, color: "rgba(242,208,136,0.85)", rise: 190 });
 
         // Scene 6A: Sunlight & Breeze (0 - 22.6s)
