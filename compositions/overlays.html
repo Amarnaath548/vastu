@@ -1,0 +1,126 @@
+<!doctype html>
+<html lang="ta">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=1920, height=1080" />
+    <link rel="stylesheet" href="../assets/css/theme.css" />
+    <script src="../assets/js/gsap.min.js"></script>
+    <style>
+      #root {
+        position: relative;
+        width: 1920px;
+        height: 1080px;
+        overflow: hidden;
+        background: transparent;
+      }
+      .ov { position: absolute; inset: 0; opacity: 0; }
+      .ov-top { position: absolute; top: 100px; left: 0; right: 0; text-align: center; }
+      .ov-mid { position: absolute; top: 240px; left: 210px; right: 210px; min-height: 520px; display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center;
+        background: radial-gradient(ellipse 58% 52% at 50% 50%, rgba(8,5,3,.84), rgba(8,5,3,.55) 60%, transparent 100%); }
+      .ov-eyebrow { font-size: 34px; font-weight: 700; letter-spacing: .12em; color: #f6c973; text-shadow: 0 3px 14px #000; }
+      .ov-head { font-family: var(--font-serif); font-size: 62px; font-weight: 700; color: #fff0c4; text-shadow: 0 4px 20px #000, 0 0 40px #000; }
+      .ov-title { font-family: var(--font-serif); font-size: 140px; font-weight: 700; color: #ffe6a6; text-shadow: 0 5px 0 #4a2206, 0 0 60px rgba(240,170,60,.5), 0 14px 40px #000; }
+      .ov-quote { font-family: var(--font-serif); font-size: 60px; line-height: 1.5; font-weight: 700; color: #fff0c4; max-width: 1240px; text-shadow: 0 4px 18px #000; }
+      .ov-by { margin-top: 24px; font-size: 36px; color: #f6c973; font-weight: 600; text-shadow: 0 3px 12px #000; }
+      .ov-chip { position: absolute; display: flex; align-items: center; gap: 22px; padding: 22px 40px; border-radius: 16px; white-space: nowrap;
+        background: rgba(14,9,5,.86); border: 2px solid rgba(240,196,106,.75); font-family: var(--font-serif); font-size: 40px; font-weight: 700; color: #fff0c4; box-shadow: 0 18px 50px rgba(0,0,0,.6); }
+      .ov-chip b { color: #f6c973; font-size: 50px; }
+    </style>
+  </head>
+  <body>
+    <div id="root" data-composition-id="overlays" data-start="0" data-duration="456.990" data-width="1920" data-height="1080">
+      <div class="ov" id="ov0"><div class="ov-chip" style="left:110px;top:330px"><b>01</b><span>இவன் யார்?</span></div></div>
+      <div class="ov" id="ov1"><div class="ov-chip" style="left:110px;top:480px"><b>02</b><span>இவனை ஏன் தேவர்கள் அடக்கினார்கள்?</span></div></div>
+      <div class="ov" id="ov2"><div class="ov-chip" style="left:110px;top:630px"><b>03</b><span>ஒவ்வொரு வீட்டிலும் இவனுக்கு ஏன் வழிபாடு?</span></div></div>
+      <div class="ov" id="ov3"><div class="ov-mid"><div class="ov-eyebrow">வாஸ்து சாஸ்திரத்தின் மூலக்கதை</div><div class="ov-title">வாஸ்து புருஷன்</div></div></div>
+      <div class="ov" id="ov4"><div class="ov-chip" style="left:150px;top:720px"><span>மத்ஸ்ய புராணம்</span></div></div>
+      <div class="ov" id="ov5"><div class="ov-chip" style="left:740px;top:720px"><span>அக்னி புராணம்</span></div></div>
+      <div class="ov" id="ov6"><div class="ov-chip" style="left:1310px;top:720px"><span>பிருஹத் சம்ஹிதை</span></div></div>
+      <div class="ov" id="ov7"><div class="ov-top"><div class="ov-eyebrow">கடும் தவம்</div><div class="ov-head">பல ஆண்டுகள் அசையாமல் நின்றான்</div></div></div>
+      <div class="ov" id="ov8"><div class="ov-mid"><div class="ov-quote">“இந்த மூன்று உலகங்களையும் விழுங்கும் சக்தியை எனக்குத் தாருங்கள்”</div></div></div>
+      <div class="ov" id="ov9"><div class="ov-mid"><div class="ov-quote">“அப்படியே ஆகட்டும்”</div><div class="ov-by">— மகாதேவன்</div></div></div>
+      <div class="ov" id="ov10"><div class="ov-top"><div class="ov-eyebrow">வாஸ்து புருஷ மண்டலம்</div><div class="ov-head">45 தேவர்கள்</div></div></div>
+      <div class="ov" id="ov11"><div class="ov-mid"><div class="ov-quote">“நான் என்ன குற்றம் செய்தேன்? என்னை ஏன் இப்படிப் பிணைக்கிறீர்கள்?”</div></div></div>
+      <div class="ov" id="ov12"><div class="ov-chip" style="left:330px;top:720px"><span>வீடு</span></div></div>
+      <div class="ov" id="ov13"><div class="ov-chip" style="left:820px;top:720px"><span>கோயில்</span></div></div>
+      <div class="ov" id="ov14"><div class="ov-chip" style="left:1340px;top:720px"><span>நகரம்</span></div></div>
+      <div class="ov" id="ov15"><div class="ov-top"><div class="ov-eyebrow">அச்சத்திலிருந்து காவலுக்கு</div><div class="ov-head">வாஸ்து புருஷன்</div></div></div>
+      <div class="ov" id="ov16"><div class="ov-mid"><div class="ov-quote">“நான் இங்கே வாழ அனுமதி தாருங்கள்”</div><div class="ov-by">பூமி பூஜை</div></div></div>
+      <div class="ov" id="ov17"><div class="ov-mid"><div class="ov-quote">லைக் • சப்ஸ்கிரைப்</div></div></div>
+      <div class="ov" id="ov18"><div class="ov-top"><div class="ov-eyebrow">தலை</div><div class="ov-head">வடகிழக்கு — ஈசான்யம்</div></div></div>
+      <div class="ov" id="ov19"><div class="ov-top"><div class="ov-eyebrow">வடகிழக்கு</div><div class="ov-head">பூஜை அறை</div></div></div>
+      <div class="ov" id="ov20"><div class="ov-top"><div class="ov-eyebrow">கால்கள்</div><div class="ov-head">தென்மேற்கு — நிருதி</div></div></div>
+      <div class="ov" id="ov21"><div class="ov-top"><div class="ov-eyebrow">அஷ்ட திக்பாலகர்கள்</div><div class="ov-head">எட்டுத் திசைகள், எட்டுக் காவலர்கள்</div></div></div>
+      <div class="ov" id="ov22"><div class="ov-top"><div class="ov-eyebrow">சிற்ப நூல்</div><div class="ov-head">மயமதம்</div></div></div>
+      <div class="ov" id="ov23"><div class="ov-top"><div class="ov-eyebrow">சிற்ப நூல்கள்</div><div class="ov-head">மானசாரம் • விஸ்வகர்ம பிரகாசம்</div></div></div>
+      <div class="ov" id="ov24"><div class="ov-top"><div class="ov-eyebrow">தமிழ் மரபு</div><div class="ov-head">மனையடி சாஸ்திரம்</div></div></div>
+      <div class="ov" id="ov25"><div class="ov-top"><div class="ov-eyebrow">ஒன்று தெளிவாக</div><div class="ov-head">வாஸ்து அச்சத்தை விற்கும் வியாபாரம் அல்ல</div></div></div>
+      <div class="ov" id="ov26"><div class="ov-mid"><div class="ov-title">ஓம் நமசிவாய</div></div></div>
+      <div class="ov" id="ov27"><div class="ov-mid"><div class="ov-quote">உங்கள் வீட்டில் பூமி பூஜை நினைவு உண்டா?</div><div class="ov-by">கமெண்டில் பகிருங்கள்</div></div></div>
+    </div>
+    <script>
+      (function () {
+        const tl = gsap.timeline({ paused: true });
+        tl.fromTo("#ov0",{opacity:0,y:24},{opacity:1,y:0,duration:0.6,ease:"power2.out"},25.6);
+        tl.to("#ov0",{opacity:0,duration:0.3},34.10);
+        tl.fromTo("#ov1",{opacity:0,y:24},{opacity:1,y:0,duration:0.6,ease:"power2.out"},26.8);
+        tl.to("#ov1",{opacity:0,duration:0.3},34.10);
+        tl.fromTo("#ov2",{opacity:0,y:24},{opacity:1,y:0,duration:0.6,ease:"power2.out"},29.7);
+        tl.to("#ov2",{opacity:0,duration:0.3},34.10);
+        tl.fromTo("#ov3",{opacity:0,y:24},{opacity:1,y:0,duration:0.6,ease:"power2.out"},34.9);
+        tl.to("#ov3",{opacity:0,duration:0.3},39.70);
+        tl.fromTo("#ov4",{opacity:0,y:24},{opacity:1,y:0,duration:0.6,ease:"power2.out"},40.8);
+        tl.to("#ov4",{opacity:0,duration:0.3},49.80);
+        tl.fromTo("#ov5",{opacity:0,y:24},{opacity:1,y:0,duration:0.6,ease:"power2.out"},43.7);
+        tl.to("#ov5",{opacity:0,duration:0.3},49.80);
+        tl.fromTo("#ov6",{opacity:0,y:24},{opacity:1,y:0,duration:0.6,ease:"power2.out"},45.0);
+        tl.to("#ov6",{opacity:0,duration:0.3},49.80);
+        tl.fromTo("#ov7",{opacity:0,y:24},{opacity:1,y:0,duration:0.6,ease:"power2.out"},66.0);
+        tl.to("#ov7",{opacity:0,duration:0.3},70.50);
+        tl.fromTo("#ov8",{opacity:0,y:24},{opacity:1,y:0,duration:0.6,ease:"power2.out"},79.8);
+        tl.to("#ov8",{opacity:0,duration:0.3},85.50);
+        tl.fromTo("#ov9",{opacity:0,y:24},{opacity:1,y:0,duration:0.6,ease:"power2.out"},86.9);
+        tl.to("#ov9",{opacity:0,duration:0.3},89.70);
+        tl.fromTo("#ov10",{opacity:0,y:24},{opacity:1,y:0,duration:0.6,ease:"power2.out"},154.9);
+        tl.to("#ov10",{opacity:0,duration:0.3},159.50);
+        tl.fromTo("#ov11",{opacity:0,y:24},{opacity:1,y:0,duration:0.6,ease:"power2.out"},180.0);
+        tl.to("#ov11",{opacity:0,duration:0.3},184.10);
+        tl.fromTo("#ov12",{opacity:0,y:24},{opacity:1,y:0,duration:0.6,ease:"power2.out"},201.2);
+        tl.to("#ov12",{opacity:0,duration:0.3},208.70);
+        tl.fromTo("#ov13",{opacity:0,y:24},{opacity:1,y:0,duration:0.6,ease:"power2.out"},202.7);
+        tl.to("#ov13",{opacity:0,duration:0.3},208.70);
+        tl.fromTo("#ov14",{opacity:0,y:24},{opacity:1,y:0,duration:0.6,ease:"power2.out"},204.0);
+        tl.to("#ov14",{opacity:0,duration:0.3},208.70);
+        tl.fromTo("#ov15",{opacity:0,y:24},{opacity:1,y:0,duration:0.6,ease:"power2.out"},220.9);
+        tl.to("#ov15",{opacity:0,duration:0.3},223.40);
+        tl.fromTo("#ov16",{opacity:0,y:24},{opacity:1,y:0,duration:0.6,ease:"power2.out"},236.0);
+        tl.to("#ov16",{opacity:0,duration:0.3},241.10);
+        tl.fromTo("#ov17",{opacity:0,y:24},{opacity:1,y:0,duration:0.6,ease:"power2.out"},241.9);
+        tl.to("#ov17",{opacity:0,duration:0.3},249.70);
+        tl.fromTo("#ov18",{opacity:0,y:24},{opacity:1,y:0,duration:0.6,ease:"power2.out"},255.6);
+        tl.to("#ov18",{opacity:0,duration:0.3},265.00);
+        tl.fromTo("#ov19",{opacity:0,y:24},{opacity:1,y:0,duration:0.6,ease:"power2.out"},273.7);
+        tl.to("#ov19",{opacity:0,duration:0.3},280.50);
+        tl.fromTo("#ov20",{opacity:0,y:24},{opacity:1,y:0,duration:0.6,ease:"power2.out"},281.2);
+        tl.to("#ov20",{opacity:0,duration:0.3},289.90);
+        tl.fromTo("#ov21",{opacity:0,y:24},{opacity:1,y:0,duration:0.6,ease:"power2.out"},298.1);
+        tl.to("#ov21",{opacity:0,duration:0.3},301.90);
+        tl.fromTo("#ov22",{opacity:0,y:24},{opacity:1,y:0,duration:0.6,ease:"power2.out"},342.6);
+        tl.to("#ov22",{opacity:0,duration:0.3},348.90);
+        tl.fromTo("#ov23",{opacity:0,y:24},{opacity:1,y:0,duration:0.6,ease:"power2.out"},349.6);
+        tl.to("#ov23",{opacity:0,duration:0.3},354.30);
+        tl.fromTo("#ov24",{opacity:0,y:24},{opacity:1,y:0,duration:0.6,ease:"power2.out"},355.0);
+        tl.to("#ov24",{opacity:0,duration:0.3},363.20);
+        tl.fromTo("#ov25",{opacity:0,y:24},{opacity:1,y:0,duration:0.6,ease:"power2.out"},380.4);
+        tl.to("#ov25",{opacity:0,duration:0.3},390.40);
+        tl.fromTo("#ov26",{opacity:0,y:24},{opacity:1,y:0,duration:0.6,ease:"power2.out"},440.0);
+        tl.to("#ov26",{opacity:0,duration:0.3},443.10);
+        tl.fromTo("#ov27",{opacity:0,y:24},{opacity:1,y:0,duration:0.6,ease:"power2.out"},444.0);
+        tl.to("#ov27",{opacity:0,duration:0.3},455.70);
+        window.__timelines = window.__timelines || {};
+        window.__timelines["overlays"] = tl;
+        tl.seek(0);
+      })();
+    </script>
+  </body>
+</html>

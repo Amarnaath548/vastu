@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="ta">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=1920, height=1080" />
+    <script src="../assets/js/gsap.min.js"></script>
+    <style>
+      #root {
+        position: relative;
+        width: 1920px;
+        height: 1080px;
+        overflow: hidden;
+        background: transparent;
+      }
+      .shot {
+        position: absolute;
+        inset: 0;
+        width: 1920px;
+        height: 1080px;
+        object-fit: cover;
+        opacity: 0;
+      }
+    </style>
+  </head>
+  <body>
+    <div id="root" data-composition-id="shots-ch4" data-start="0" data-duration="64.590" data-width="1920" data-height="1080">
+      <img class="shot" id="shot30" src="../assets/images/aerial_view_of_vastu_purusha.jpg" alt="" style="transform-origin:55% 50%" />
+      <img class="shot" id="shot31" src="../assets/images/top_down_vastu_purusha_mandala.jpg" alt="" style="transform-origin:55% 40%" />
+      <img class="shot" id="shot32" src="../assets/images/lord_brahmas_blessing.jpg" alt="" style="transform-origin:45% 50%" />
+      <img class="shot" id="shot33" src="../assets/images/lord_brahma_character_reference.jpg" alt="" style="transform-origin:50% 30%" />
+      <img class="shot" id="shot34" src="../assets/images/ancient_south_indian_settlement.jpg" alt="" style="transform-origin:55% 40%" />
+      <img class="shot" id="shot35" src="../assets/images/traditional_indian_house_construction.jpg" alt="" style="transform-origin:50% 55%" />
+      <img class="shot" id="shot36" src="../assets/images/sunlight_in_traditional_indian_home.jpg" alt="" style="transform-origin:45% 50%" />
+      <img class="shot" id="shot37" src="../assets/images/vastu_purusha_cosmic_guardian.jpg" alt="" style="transform-origin:35% 65%" />
+    </div>
+    <script>
+      (function () {
+        const tl = gsap.timeline({ paused: true });
+        tl.fromTo("#shot30",{opacity:0},{opacity:1,duration:0.8,ease:"none",immediateRender:true},0.000);
+        tl.fromTo("#shot30",{"scale": 1.02},{"scale": 1.14, "duration": 9.38, "ease": "none"},0.000);
+        tl.set("#shot30",{opacity:0},9.430);
+        tl.fromTo("#shot31",{opacity:0},{opacity:1,duration:0.8,ease:"none",immediateRender:true},8.580);
+        tl.fromTo("#shot31",{"scale": 1.02},{"scale": 1.14, "duration": 8.5, "ease": "none"},8.580);
+        tl.set("#shot31",{opacity:0},17.130);
+        tl.fromTo("#shot32",{opacity:0},{opacity:1,duration:0.8,ease:"none",immediateRender:true},16.280);
+        tl.fromTo("#shot32",{"scale": 1.12, "x": 60},{"scale": 1.12, "x": -60, "duration": 16.1, "ease": "none"},16.280);
+        tl.set("#shot32",{opacity:0},32.430);
+        tl.fromTo("#shot33",{opacity:0},{opacity:1,duration:0.8,ease:"none",immediateRender:true},31.580);
+        tl.fromTo("#shot33",{"scale": 1.02},{"scale": 1.14, "duration": 8.4, "ease": "none"},31.580);
+        tl.set("#shot33",{opacity:0},40.030);
+        tl.fromTo("#shot34",{opacity:0},{opacity:1,duration:0.8,ease:"none",immediateRender:true},39.180);
+        tl.fromTo("#shot34",{"scale": 1.12, "x": -60},{"scale": 1.12, "x": 60, "duration": 10.8, "ease": "none"},39.180);
+        tl.set("#shot34",{opacity:0},50.030);
+        tl.fromTo("#shot35",{opacity:0},{opacity:1,duration:0.8,ease:"none",immediateRender:true},49.180);
+        tl.fromTo("#shot35",{"scale": 1.12, "x": 60},{"scale": 1.12, "x": -60, "duration": 5.1, "ease": "none"},49.180);
+        tl.set("#shot35",{opacity:0},54.330);
+        tl.fromTo("#shot36",{opacity:0},{opacity:1,duration:0.8,ease:"none",immediateRender:true},53.480);
+        tl.fromTo("#shot36",{"scale": 1.02},{"scale": 1.14, "duration": 4.3, "ease": "none"},53.480);
+        tl.set("#shot36",{opacity:0},57.830);
+        tl.fromTo("#shot37",{opacity:0},{opacity:1,duration:0.8,ease:"none",immediateRender:true},56.980);
+        tl.fromTo("#shot37",{"scale": 1.15},{"scale": 1.03, "duration": 7.56, "ease": "none"},56.980);
+        tl.set("#shot37",{opacity:0},64.590);
+        window.__timelines = window.__timelines || {};
+        window.__timelines["shots-ch4"] = tl;
+        tl.seek(0);
+      })();
+    </script>
+  </body>
+</html>

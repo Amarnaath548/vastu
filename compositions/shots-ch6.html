@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="ta">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=1920, height=1080" />
+    <script src="../assets/js/gsap.min.js"></script>
+    <style>
+      #root {
+        position: relative;
+        width: 1920px;
+        height: 1080px;
+        overflow: hidden;
+        background: transparent;
+      }
+      .shot {
+        position: absolute;
+        inset: 0;
+        width: 1920px;
+        height: 1080px;
+        object-fit: cover;
+        opacity: 0;
+      }
+    </style>
+  </head>
+  <body>
+    <div id="root" data-composition-id="shots-ch6" data-start="0" data-duration="67.890" data-width="1920" data-height="1080">
+      <img class="shot" id="shot48" src="../assets/images/sunlight_in_traditional_indian_home.jpg" alt="" style="transform-origin:40% 50%" />
+      <img class="shot" id="shot49" src="../assets/images/ancient_indian_forest.jpg" alt="" style="transform-origin:65% 50%" />
+      <img class="shot" id="shot50" src="../assets/images/celestial_realm_of_the_devas.jpg" alt="" style="transform-origin:50% 40%" />
+      <img class="shot" id="shot51" src="../assets/images/south_indian_temple_interior.jpg" alt="" style="transform-origin:60% 50%" />
+      <img class="shot" id="shot52" src="../assets/images/traditional_indian_house_construction.jpg" alt="" style="transform-origin:40% 50%" />
+      <img class="shot" id="shot53" src="../assets/images/traditional_south_indian_temple.jpg" alt="" style="transform-origin:65% 35%" />
+      <img class="shot" id="shot54" src="../assets/images/south_indian_home_floor_plan.jpg" alt="" style="transform-origin:50% 50%" />
+      <img class="shot" id="shot55" src="../assets/images/traditional_vastu_purusha_mandala.jpg" alt="" style="transform-origin:50% 50%" />
+      <img class="shot" id="shot56" src="../assets/images/south_indian_temple_cutaway.jpg" alt="" style="transform-origin:45% 50%" />
+      <img class="shot" id="shot57" src="../assets/images/south_indian_temple_interior.jpg" alt="" style="transform-origin:65% 55%" />
+    </div>
+    <script>
+      (function () {
+        const tl = gsap.timeline({ paused: true });
+        tl.fromTo("#shot48",{opacity:0},{opacity:1,duration:0.8,ease:"none",immediateRender:true},0.000);
+        tl.fromTo("#shot48",{"scale": 1.12, "x": 60},{"scale": 1.12, "x": -60, "duration": 10.7, "ease": "none"},0.000);
+        tl.set("#shot48",{opacity:0},10.750);
+        tl.fromTo("#shot49",{opacity:0},{opacity:1,duration:0.8,ease:"none",immediateRender:true},9.900);
+        tl.fromTo("#shot49",{"scale": 1.02},{"scale": 1.14, "duration": 9.5, "ease": "none"},9.900);
+        tl.set("#shot49",{opacity:0},19.450);
+        tl.fromTo("#shot50",{opacity:0},{opacity:1,duration:0.8,ease:"none",immediateRender:true},18.600);
+        tl.fromTo("#shot50",{"scale": 1.02},{"scale": 1.14, "duration": 4.8, "ease": "none"},18.600);
+        tl.set("#shot50",{opacity:0},23.450);
+        tl.fromTo("#shot51",{opacity:0},{opacity:1,duration:0.8,ease:"none",immediateRender:true},22.600);
+        tl.fromTo("#shot51",{"scale": 1.02},{"scale": 1.14, "duration": 4.0, "ease": "none"},22.600);
+        tl.set("#shot51",{opacity:0},26.650);
+        tl.fromTo("#shot52",{opacity:0},{opacity:1,duration:0.8,ease:"none",immediateRender:true},25.800);
+        tl.fromTo("#shot52",{"scale": 1.12, "x": -60},{"scale": 1.12, "x": 60, "duration": 7.3, "ease": "none"},25.800);
+        tl.set("#shot52",{opacity:0},33.150);
+        tl.fromTo("#shot53",{opacity:0},{opacity:1,duration:0.8,ease:"none",immediateRender:true},32.300);
+        tl.fromTo("#shot53",{"scale": 1.02},{"scale": 1.14, "duration": 7.8, "ease": "none"},32.300);
+        tl.set("#shot53",{opacity:0},40.150);
+        tl.fromTo("#shot54",{opacity:0},{opacity:1,duration:0.8,ease:"none",immediateRender:true},39.300);
+        tl.fromTo("#shot54",{"scale": 1.15},{"scale": 1.03, "duration": 6.2, "ease": "none"},39.300);
+        tl.set("#shot54",{opacity:0},45.550);
+        tl.fromTo("#shot55",{opacity:0},{opacity:1,duration:0.8,ease:"none",immediateRender:true},44.700);
+        tl.fromTo("#shot55",{"scale": 1.15},{"scale": 1.03, "duration": 9.7, "ease": "none"},44.700);
+        tl.set("#shot55",{opacity:0},54.450);
+        tl.fromTo("#shot56",{opacity:0},{opacity:1,duration:0.8,ease:"none",immediateRender:true},53.600);
+        tl.fromTo("#shot56",{"scale": 1.12, "x": -60},{"scale": 1.12, "x": 60, "duration": 9.0, "ease": "none"},53.600);
+        tl.set("#shot56",{opacity:0},62.650);
+        tl.fromTo("#shot57",{opacity:0},{opacity:1,duration:0.8,ease:"none",immediateRender:true},61.800);
+        tl.fromTo("#shot57",{"scale": 1.02},{"scale": 1.14, "duration": 6.04, "ease": "none"},61.800);
+        tl.set("#shot57",{opacity:0},67.890);
+        window.__timelines = window.__timelines || {};
+        window.__timelines["shots-ch6"] = tl;
+        tl.seek(0);
+      })();
+    </script>
+  </body>
+</html>

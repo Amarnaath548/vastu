@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="ta">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=1920, height=1080" />
+    <script src="../assets/js/gsap.min.js"></script>
+    <style>
+      #root {
+        position: relative;
+        width: 1920px;
+        height: 1080px;
+        overflow: hidden;
+        background: transparent;
+      }
+      .shot {
+        position: absolute;
+        inset: 0;
+        width: 1920px;
+        height: 1080px;
+        object-fit: cover;
+        opacity: 0;
+      }
+    </style>
+  </head>
+  <body>
+    <div id="root" data-composition-id="shots-ch3" data-start="0" data-duration="49.730" data-width="1920" data-height="1080">
+      <img class="shot" id="shot17" src="../assets/images/vastu_purusha_character_reference.jpg" alt="" style="transform-origin:50% 30%" />
+      <img class="shot" id="shot18" src="../assets/images/vastu_spreads_across_the_universe.jpg" alt="" style="transform-origin:50% 45%" />
+      <img class="shot" id="shot19" src="../assets/images/celestial_realm_of_the_devas.jpg" alt="" style="transform-origin:50% 45%" />
+      <img class="shot" id="shot20" src="../assets/images/indra_character_reference.jpg" alt="" style="transform-origin:50% 35%" />
+      <img class="shot" id="shot21" src="../assets/images/varuna_character_reference.jpg" alt="" style="transform-origin:50% 35%" />
+      <img class="shot" id="shot22" src="../assets/images/four_directional_guardians.jpg" alt="" style="transform-origin:20% 97%" />
+      <img class="shot" id="shot23" src="../assets/images/kubera_character_reference.jpg" alt="" style="transform-origin:50% 35%" />
+      <img class="shot" id="shot24" src="../assets/images/gods_assemble_in_celestial_realm.jpg" alt="" style="transform-origin:50% 45%" />
+      <img class="shot" id="shot25" src="../assets/images/dark_storm_clouds_and_lightning.jpg" alt="" style="transform-origin:55% 70%" />
+      <img class="shot" id="shot26" src="../assets/images/gods_restrain_vastu_purusha.jpg" alt="" style="transform-origin:35% 55%" />
+      <img class="shot" id="shot27" src="../assets/images/lord_brahma_descends.jpg" alt="" style="transform-origin:50% 35%" />
+      <img class="shot" id="shot28" src="../assets/images/brahmasthana_glowing_mandala.jpg" alt="" style="transform-origin:50% 50%" />
+      <img class="shot" id="shot29" src="../assets/images/traditional_vastu_purusha_mandala.jpg" alt="" style="transform-origin:50% 50%" />
+    </div>
+    <script>
+      (function () {
+        const tl = gsap.timeline({ paused: true });
+        tl.fromTo("#shot17",{opacity:0},{opacity:1,duration:0.8,ease:"none",immediateRender:true},0.000);
+        tl.fromTo("#shot17",{"scale": 1.02},{"scale": 1.14, "duration": 4.36, "ease": "none"},0.000);
+        tl.set("#shot17",{opacity:0},4.410);
+        tl.fromTo("#shot18",{opacity:0},{opacity:1,duration:0.8,ease:"none",immediateRender:true},3.560);
+        tl.fromTo("#shot18",{"scale": 1.15},{"scale": 1.03, "duration": 7.7, "ease": "none"},3.560);
+        tl.set("#shot18",{opacity:0},11.310);
+        tl.fromTo("#shot19",{opacity:0},{opacity:1,duration:0.8,ease:"none",immediateRender:true},10.460);
+        tl.fromTo("#shot19",{"scale": 1.12, "x": -60},{"scale": 1.12, "x": 60, "duration": 7.7, "ease": "none"},10.460);
+        tl.set("#shot19",{opacity:0},18.210);
+        tl.fromTo("#shot20",{opacity:0},{opacity:1,duration:0.35,ease:"none",immediateRender:true},17.585);
+        tl.fromTo("#shot20",{"scale": 1.02},{"scale": 1.14, "duration": 1.65, "ease": "none"},17.585);
+        tl.set("#shot20",{opacity:0},19.510);
+        tl.fromTo("#shot21",{opacity:0},{opacity:1,duration:0.35,ease:"none",immediateRender:true},18.885);
+        tl.fromTo("#shot21",{"scale": 1.02},{"scale": 1.14, "duration": 1.45, "ease": "none"},18.885);
+        tl.set("#shot21",{opacity:0},20.610);
+        tl.fromTo("#shot22",{opacity:0},{opacity:1,duration:0.35,ease:"none",immediateRender:true},19.985);
+        tl.fromTo("#shot22",{"scale": 2.1},{"scale": 2.2, "duration": 1.35, "ease": "none"},19.985);
+        tl.set("#shot22",{opacity:0},21.610);
+        tl.fromTo("#shot23",{opacity:0},{opacity:1,duration:0.35,ease:"none",immediateRender:true},20.985);
+        tl.fromTo("#shot23",{"scale": 1.02},{"scale": 1.14, "duration": 1.75, "ease": "none"},20.985);
+        tl.set("#shot23",{opacity:0},23.010);
+        tl.fromTo("#shot24",{opacity:0},{opacity:1,duration:0.8,ease:"none",immediateRender:true},22.160);
+        tl.fromTo("#shot24",{"scale": 1.15},{"scale": 1.03, "duration": 3.4, "ease": "none"},22.160);
+        tl.set("#shot24",{opacity:0},25.610);
+        tl.fromTo("#shot25",{opacity:0},{opacity:1,duration:0.8,ease:"none",immediateRender:true},24.760);
+        tl.fromTo("#shot25",{"scale": 1.02},{"scale": 1.14, "duration": 4.8, "ease": "none"},24.760);
+        tl.set("#shot25",{opacity:0},29.610);
+        tl.fromTo("#shot26",{opacity:0},{opacity:1,duration:0.8,ease:"none",immediateRender:true},28.760);
+        tl.fromTo("#shot26",{"scale": 1.02},{"scale": 1.14, "duration": 8.7, "ease": "none"},28.760);
+        tl.set("#shot26",{opacity:0},37.510);
+        tl.fromTo("#shot27",{opacity:0},{opacity:1,duration:0.8,ease:"none",immediateRender:true},36.660);
+        tl.fromTo("#shot27",{"scale": 1.15},{"scale": 1.03, "duration": 3.5, "ease": "none"},36.660);
+        tl.set("#shot27",{opacity:0},40.210);
+        tl.fromTo("#shot28",{opacity:0},{opacity:1,duration:0.8,ease:"none",immediateRender:true},39.360);
+        tl.fromTo("#shot28",{"scale": 1.02},{"scale": 1.14, "duration": 5.0, "ease": "none"},39.360);
+        tl.set("#shot28",{opacity:0},44.410);
+        tl.fromTo("#shot29",{opacity:0},{opacity:1,duration:0.8,ease:"none",immediateRender:true},43.560);
+        tl.fromTo("#shot29",{"scale": 1.02},{"scale": 1.14, "duration": 6.12, "ease": "none"},43.560);
+        tl.set("#shot29",{opacity:0},49.730);
+        window.__timelines = window.__timelines || {};
+        window.__timelines["shots-ch3"] = tl;
+        tl.seek(0);
+      })();
+    </script>
+  </body>
+</html>

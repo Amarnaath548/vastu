@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="ta">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=1920, height=1080" />
+    <script src="../assets/js/gsap.min.js"></script>
+    <style>
+      #root {
+        position: relative;
+        width: 1920px;
+        height: 1080px;
+        overflow: hidden;
+        background: transparent;
+      }
+      .shot {
+        position: absolute;
+        inset: 0;
+        width: 1920px;
+        height: 1080px;
+        object-fit: cover;
+        opacity: 0;
+      }
+    </style>
+  </head>
+  <body>
+    <div id="root" data-composition-id="shots-ch7" data-start="0" data-duration="80.250" data-width="1920" data-height="1080">
+      <img class="shot" id="shot58" src="../assets/images/ancient_indian_forest.jpg" alt="" style="transform-origin:60% 50%" />
+      <img class="shot" id="shot59" src="../assets/images/traditional_bhoomi_puja_ceremony.jpg" alt="" style="transform-origin:50% 55%" />
+      <img class="shot" id="shot60" src="../assets/images/vastu_purusha_cosmic_guardian.jpg" alt="" style="transform-origin:30% 65%" />
+      <img class="shot" id="shot61" src="../assets/images/lord_brahmas_blessing.jpg" alt="" style="transform-origin:40% 40%" />
+      <img class="shot" id="shot62" src="../assets/images/sunlight_in_traditional_indian_home.jpg" alt="" style="transform-origin:45% 50%" />
+      <img class="shot" id="shot63" src="../assets/images/earth_cross_section.jpg" alt="" style="transform-origin:50% 60%" />
+      <img class="shot" id="shot64" src="../assets/images/shiva_appears_before_vastu_purusha.jpg" alt="" style="transform-origin:60% 35%" />
+      <img class="shot" id="shot65" src="../assets/images/golden_sunrise_over_ancient_india.jpg" alt="" style="transform-origin:50% 45%" />
+    </div>
+    <script>
+      (function () {
+        const tl = gsap.timeline({ paused: true });
+        tl.fromTo("#shot58",{opacity:0},{opacity:1,duration:0.8,ease:"none",immediateRender:true},0.000);
+        tl.fromTo("#shot58",{"scale": 1.15},{"scale": 1.03, "duration": 14.66, "ease": "none"},0.000);
+        tl.set("#shot58",{opacity:0},14.710);
+        tl.fromTo("#shot59",{opacity:0},{opacity:1,duration:0.8,ease:"none",immediateRender:true},13.860);
+        tl.fromTo("#shot59",{"scale": 1.15},{"scale": 1.03, "duration": 10.5, "ease": "none"},13.860);
+        tl.set("#shot59",{opacity:0},24.410);
+        tl.fromTo("#shot60",{opacity:0},{opacity:1,duration:0.8,ease:"none",immediateRender:true},23.560);
+        tl.fromTo("#shot60",{"scale": 1.02},{"scale": 1.14, "duration": 14.1, "ease": "none"},23.560);
+        tl.set("#shot60",{opacity:0},37.710);
+        tl.fromTo("#shot61",{opacity:0},{opacity:1,duration:0.8,ease:"none",immediateRender:true},36.860);
+        tl.fromTo("#shot61",{"scale": 1.02},{"scale": 1.14, "duration": 15.4, "ease": "none"},36.860);
+        tl.set("#shot61",{opacity:0},52.310);
+        tl.fromTo("#shot62",{opacity:0},{opacity:1,duration:0.8,ease:"none",immediateRender:true},51.460);
+        tl.fromTo("#shot62",{"scale": 1.15},{"scale": 1.03, "duration": 6.8, "ease": "none"},51.460);
+        tl.set("#shot62",{opacity:0},58.310);
+        tl.fromTo("#shot63",{opacity:0},{opacity:1,duration:0.8,ease:"none",immediateRender:true},57.460);
+        tl.fromTo("#shot63",{"scale": 1.02},{"scale": 1.14, "duration": 6.1, "ease": "none"},57.460);
+        tl.set("#shot63",{opacity:0},63.610);
+        tl.fromTo("#shot64",{opacity:0},{opacity:1,duration:0.8,ease:"none",immediateRender:true},62.760);
+        tl.fromTo("#shot64",{"scale": 1.15},{"scale": 1.03, "duration": 4.5, "ease": "none"},62.760);
+        tl.set("#shot64",{opacity:0},67.310);
+        tl.fromTo("#shot65",{opacity:0},{opacity:1,duration:0.8,ease:"none",immediateRender:true},66.460);
+        tl.fromTo("#shot65",{"scale": 1.02},{"scale": 1.14, "duration": 13.79, "ease": "none"},66.460);
+        window.__timelines = window.__timelines || {};
+        window.__timelines["shots-ch7"] = tl;
+        tl.seek(0);
+      })();
+    </script>
+  </body>
+</html>

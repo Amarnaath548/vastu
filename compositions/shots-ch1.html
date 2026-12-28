@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="ta">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=1920, height=1080" />
+    <script src="../assets/js/gsap.min.js"></script>
+    <style>
+      #root {
+        position: relative;
+        width: 1920px;
+        height: 1080px;
+        overflow: hidden;
+        background: transparent;
+      }
+      .shot {
+        position: absolute;
+        inset: 0;
+        width: 1920px;
+        height: 1080px;
+        object-fit: cover;
+        opacity: 0;
+      }
+      #shot0 { opacity: 1; }
+    </style>
+  </head>
+  <body>
+    <div id="root" data-composition-id="shots-ch1" data-start="0" data-duration="40.690" data-width="1920" data-height="1080">
+      <img class="shot" id="shot0" src="../assets/images/cosmic_battlefield.jpg" alt="" style="transform-origin:35% 45%" />
+      <img class="shot" id="shot1" src="../assets/images/shiva_close_up_in_battle.jpg" alt="" style="transform-origin:50% 35%" />
+      <img class="shot" id="shot2" src="../assets/images/divine_sweat_drop.jpg" alt="" style="transform-origin:70% 70%" />
+      <img class="shot" id="shot3" src="../assets/images/birth_of_vastu_purusha.jpg" alt="" style="transform-origin:50% 45%" />
+      <img class="shot" id="shot4" src="../assets/images/hungry_giant_vastu_purusha.jpg" alt="" style="transform-origin:55% 35%" />
+      <img class="shot" id="shot5" src="../assets/images/colossal_vastu_purusha.jpg" alt="" style="transform-origin:50% 30%" />
+      <img class="shot" id="shot6" src="../assets/images/3d_vastu_purusha_mandala.jpg" alt="" style="transform-origin:50% 45%" />
+    </div>
+    <script>
+      (function () {
+        const tl = gsap.timeline({ paused: true });
+        tl.fromTo("#shot0",{"scale": 1.02},{"scale": 1.14, "duration": 7.8, "ease": "none"},0.000);
+        tl.set("#shot0",{opacity:0},7.850);
+        tl.fromTo("#shot1",{opacity:0},{opacity:1,duration:0.8,ease:"none",immediateRender:true},7.000);
+        tl.fromTo("#shot1",{"scale": 1.02},{"scale": 1.14, "duration": 4.8, "ease": "none"},7.000);
+        tl.set("#shot1",{opacity:0},11.850);
+        tl.fromTo("#shot2",{opacity:0},{opacity:1,duration:0.8,ease:"none",immediateRender:true},11.000);
+        tl.fromTo("#shot2",{"scale": 1.02},{"scale": 1.14, "duration": 5.4, "ease": "none"},11.000);
+        tl.set("#shot2",{opacity:0},16.450);
+        tl.fromTo("#shot3",{opacity:0},{opacity:1,duration:0.8,ease:"none",immediateRender:true},15.600);
+        tl.fromTo("#shot3",{"scale": 1.15},{"scale": 1.03, "duration": 6.8, "ease": "none"},15.600);
+        tl.set("#shot3",{opacity:0},22.450);
+        tl.fromTo("#shot4",{opacity:0},{opacity:1,duration:0.8,ease:"none",immediateRender:true},21.600);
+        tl.fromTo("#shot4",{"scale": 1.02},{"scale": 1.14, "duration": 4.2, "ease": "none"},21.600);
+        tl.set("#shot4",{opacity:0},25.850);
+        tl.fromTo("#shot5",{opacity:0},{opacity:1,duration:0.8,ease:"none",immediateRender:true},25.000);
+        tl.fromTo("#shot5",{"scale": 1.02},{"scale": 1.14, "duration": 10.0, "ease": "none"},25.000);
+        tl.set("#shot5",{opacity:0},35.050);
+        tl.fromTo("#shot6",{opacity:0},{opacity:1,duration:0.8,ease:"none",immediateRender:true},34.200);
+        tl.fromTo("#shot6",{"scale": 1.15},{"scale": 1.03, "duration": 6.44, "ease": "none"},34.200);
+        tl.set("#shot6",{opacity:0},40.690);
+        window.__timelines = window.__timelines || {};
+        window.__timelines["shots-ch1"] = tl;
+        tl.seek(0);
+      })();
+    </script>
+  </body>
+</html>
